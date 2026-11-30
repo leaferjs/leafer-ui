@@ -137,6 +137,7 @@ There is a significant gap between “an engine” and “a mature product.” T
 | **test**      | Automated testing                | [GitHub](https://github.com/leaferjs/test)      |
 | **code**      | Example code                     | [GitHub](https://github.com/leaferjs/code)      |
 | **docs**      | Documentation                    | [GitHub](https://github.com/leaferjs/docs)      |
+| **leafer-ai** | Skills                           | [GitHub](https://github.com/leaferjs/leafer-ai) |
 
 ## 🌟 Five Years of Dedication, Staying True to Our Vision
 

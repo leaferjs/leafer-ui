@@ -136,6 +136,7 @@ leafer.add(rect)
 | **test**      | 自动化测试仓库               | [GitHub](https://github.com/leaferjs/test)      |
 | **code**      | 示例代码仓库                 | [GitHub](https://github.com/leaferjs/code)      |
 | **docs**      | 在线文档仓库                 | [GitHub](https://github.com/leaferjs/docs)      |
+| **leafer-ai** | Skills 仓库                  | [GitHub](https://github.com/leaferjs/leafer-ai) |
 
 ## 🌟 五年打磨，初心不变
 
