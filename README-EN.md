@@ -55,7 +55,7 @@ With the explosion of AI-generated content, the challenge for graphics engines h
 
 With its extreme performance and standardized capabilities, LeaferJS is an ideal foundation for:
 
-- 🤖 **AI Applications:** Infinite AI canvas, AI design tools, generative UI interactions.
+- 🤖 **AI Applications:** AI video creation canvases (short dramas and animated comics), AI infinite canvases, AI design tools, and generative UI interactions.
 - 🛠️ **Productivity Tools:** Graphic editors, online design platforms (Figma/Canva-like), whiteboards, low-code engines.
 - 📊 **Industrial Visualization:** Large-scale node systems, flowcharts, asset monitoring, massive topology diagrams.
 - 🎬 **Digital Content Generation:** Batch image/poster generation, short video frame rendering (Node.js), interactive H5.
@@ -63,7 +63,7 @@ With its extreme performance and standardized capabilities, LeaferJS is an ideal
 
 ## 🔥 Performance
 
-LeaferJS pushes the ceiling of Web graphics processing by approximately **10x**.
+LeaferJS raises the performance ceiling of Web graphics by approximately **10×**, enabling the near-instant creation of millions of graphical elements.
 
 | Test (1M Interactive Rectangles) | Traditional Canvas Libraries | **LeaferJS** | Improvement       |
 | :------------------------------- | :--------------------------- | :----------- | :---------------- |
