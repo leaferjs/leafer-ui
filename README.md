@@ -12,8 +12,6 @@
 
 开源森林: [leafer.pro](https://www.leafer.pro)
 
-PxGrow: [pxgrow.com](https://www.pxgrow.com)
-
 **👉 在浏览器里 “跑得动 100 万个图形” 的 Canvas 引擎**  
 **👉 可以做 “Figma 级编辑器” 的 Canvas 内核**
 
@@ -116,7 +114,7 @@ leafer.add(rect)
 
 [在线运行示例](https://www.leaferjs.com/examples/#official%2Fstart%2Fcreate.ts) | [图形编辑示例](https://www.leaferjs.com/examples/#official%2Fplugin%2Feditor%2Fframe%2Ftransparent.ts)
 
-## 💼 商业支持与可持续性
+## 💼 企业级支持
 
 从“一个引擎”到“一个成熟产品”之间存在巨大的研发鸿沟。为了支持开源引擎的长久维护，并协助企业跨越复杂场景的开发瓶颈，我们构建了透明且健康的生态：
 

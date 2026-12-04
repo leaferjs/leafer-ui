@@ -12,8 +12,6 @@ Official Website: [leaferjs.com](https://www.leaferjs.com)
 
 Open Forest: [leafer.pro](https://www.leafer.pro)
 
-PxGrow: [pxgrow.com](https://www.pxgrow.com)
-
 **👉 A Canvas engine that can handle 1 million graphics in the browser**  
 **👉 A Canvas core capable of building Figma-level editors**
 
@@ -117,7 +115,7 @@ leafer.add(rect)
 
 [Run Online Example](https://www.leaferjs.com/examples/#official%2Fstart%2Fcreate.ts) | [Editor Example](https://www.leaferjs.com/examples/#official%2Fplugin%2Feditor%2Fframe%2Ftransparent.ts)
 
-## 💼 Commercial Support & Sustainability
+## 💼 Enterprise Support
 
 There is a significant gap between “an engine” and “a mature product.” To ensure long-term maintenance of the open-source engine and help enterprises overcome complex development challenges, we’ve built a transparent and sustainable ecosystem:
 
