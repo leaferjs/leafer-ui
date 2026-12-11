@@ -152,6 +152,16 @@ LeaferJS [始于 2021 年](https://www.leaferjs.com/ui/blog/2023-06-28.html)，�
 - 🐞 **提交反馈：** 每一个 Issue 都是我们进步的机会。
 - 🤝 **加入社区：** 与社区开发者共同探索 Web 图形技术的极限。
 
+## 最新博客
+
+- [LeaferJS 架构揭秘：一款专业图形引擎是如何设计出来的？](https://www.leaferjs.com/ui/blog/2026-12-10.html)
+
+- [LeaferJS 五年打磨，已成熟稳定，有 WorkBuddy 即可创作](https://www.leaferjs.com/ui/blog/2026-12-04.html)
+
+- [LeaferJS WebGPU 提案：挑战千万级图形实时渲染与编辑！](https://www.leaferjs.com/ui/blog/2026-12-02.html)
+
+[更多博客](https://www.leaferjs.com/#blog)
+
 ## 参与贡献
 
 当你使用 LeaferJS 时, 你就已成为了 这个充满活力的大家庭 的一员，踏入这座建设中的“技术城堡”。只有通过每位成员的热情参与与贡献，这座城堡才能逐步走向完善。
