@@ -154,6 +154,8 @@ LeaferJS [始于 2021 年](https://www.leaferjs.com/ui/blog/2023-06-28.html)，�
 
 ## 最新博客
 
+- [【线下分享】一个人创业五年，从开源到服务大厂](https://www.leaferjs.com/ui/blog/2026-12-15.html)
+
 - [LeaferJS 架构揭秘：一款专业图形引擎是如何设计出来的？](https://www.leaferjs.com/ui/blog/2026-12-10.html)
 
 - [LeaferJS 五年打磨，已成熟稳定，有 WorkBuddy 即可创作](https://www.leaferjs.com/ui/blog/2026-12-04.html)
