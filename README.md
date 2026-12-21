@@ -2,17 +2,54 @@
 
 <br/>
 
-# LeaferJS：好用的 Canvas 引擎
+<p align="center">
+  <a href="https://www.leaferjs.com" target="_blank">
+    <img src="https://www.leaferjs.com/svg/logo/deer-logo.svg" title="LeaferJS" />
+  </a>
+</p>
 
-轻松构建可交互、可编辑的图形应用，AI 时代的无限画布引擎
+<div align="center">
+
+[![GitHub Stars](https://img.shields.io/github/stars/leaferjs/leafer-ui?style=flat-square&label=Stars&color=ffd700)](https://github.com/leaferjs/leafer-ui/stargazers)
+[![NPM Downloads](https://img.shields.io/npm/dm/@leafer-ui/draw?style=flat-square&color=32cd79)](https://www.npmjs.com/package/@leafer-ui/draw)
+[![GitHub Release](https://img.shields.io/github/v/release/leaferjs/leafer-ui)](https://github.com/leaferjs/leafer-ui/releases)
+[![GitHub License](https://img.shields.io/github/license/leaferjs/leafer-ui)](https://github.com/leaferjs/leafer-ui/blob/main/LICENSE)
+
+</div>
+
+<div align="center">
+
+[LeaferJS 官网](https://www.leaferjs.com) | [Leafer 森林](https://www.leafer.pro) | [文档](https://www.leaferjs.com/ui/guide/) | [示例](https://www.leaferjs.com/examples/) | [博客](https://www.leaferjs.com/#blog) | [Skills](https://www.leaferjs.com/ai/#start) | [MCP](https://context7.com/leaferjs/ai-docs?tab=skills) | [Ask AI](https://context7.com/leaferjs/ai-docs?tab=chat)
+
+</div>
+
+<div align="center">
 
 <b>5 年+ 持续研发 · 数十万开发者使用 · 百万级图形交互</b>
 
+</div>
+
+<br/>
+
+# LeaferJS - 好用的 Canvas 引擎
+
+**轻松构建可交互、可编辑的图形应用**
+
+LeaferJS 是一款免费开源、高性能、好用的 Canvas 引擎，可瞬间创建百万级图形，轻松构建可交互、可编辑的图形应用。AI 时代的无限画布引擎，借助 AI，人人皆可创造。Leafer 适用于 AI 无限画布、AI 设计工具、AI 视频创作（短剧、漫剧）、图形编辑、小游戏、互动应用、工业可视化等场景。
+
 [借助 AI Skills， 人人皆可创造](https://www.leaferjs.com/ai/)
 
-开源官网: [leaferjs.com](https://www.leaferjs.com)
+## AI 时代的无限画布引擎
 
-开源森林: [leafer.pro](https://www.leafer.pro)
+轻松开发类似 Lovart、LibTV、TapNow 等无限画布创意产品
+
+<p align="center">
+  <a href="https://www.bilibili.com/video/BV1E56vBwEiB" target="_blank">
+    <img src="https://www.leaferjs.com/svg/leaferjs.svg?d=1212" />
+  </a>
+</p>
+
+Leafer 致力于打造前沿的 2D 和未来的 3D 引擎技术，希望创造一套简洁、开放、现代化的 UI 绘图标准，让开发者能够快速地构建 AI 时代的网页、应用、设计、画布、游戏和动画等可视化工具。推动下一代更具个性化的 Figma、Miro、Notion、Unity、Adobe、Canva、Webflow 等创新产品诞生，激发更多创意技术与应用，让每个人都能借助 AI，创造出符合自身需求的工具。
 
 <p align="center">
   <a href="https://www.bilibili.com/video/BV1E56vBwEiB" target="_blank">
@@ -22,15 +59,6 @@
 <p align="center">
 <b>极致性能 · 极低内存 · 类 DOM API · 图形编辑 · 跨平台 · 零依赖 · 轻量 (70KB min+gzip)</b>
 </p>
-
-<div align="center">
-
-[![NPM Downloads](https://img.shields.io/npm/dm/@leafer-ui/draw?style=flat-square&color=32cd79)](https://www.npmjs.com/package/@leafer-ui/draw)
-[![GitHub Stars](https://img.shields.io/github/stars/leaferjs/leafer-ui?style=flat-square&label=Stars&color=ffd700)](https://github.com/leaferjs/leafer-ui/stargazers)
-[![GitHub Release](https://img.shields.io/github/v/release/leaferjs/leafer-ui)](https://github.com/leaferjs/leafer-ui/releases)
-[![GitHub License](https://img.shields.io/github/license/leaferjs/leafer-ui)](https://github.com/leaferjs/leafer-ui/blob/main/LICENSE)
-
-</div>
 
 ## 🎨 应用场景
 
