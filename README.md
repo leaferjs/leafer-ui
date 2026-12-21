@@ -39,8 +39,8 @@
 
 LeaferJS（简称 Leafer）是一款免费开源、高性能、**好用的 Canvas 引擎**，可瞬间创建百万级图形，**轻松构建可交互、可编辑的图形应用**。Leafer 适用于 AI 无限画布、AI 设计工具、AI 视频创作（短剧、漫剧）、图形编辑、小游戏、互动应用、工业可视化等场景。
 
-**👉 在浏览器里 “跑得动 100 万个图形” 的 Canvas 引擎**  
-**👉 可以做 “Figma 级编辑器” 的 Canvas 内核**
+👉 在浏览器里 “跑得动 100 万个图形” 的 Canvas 引擎  
+👉 可以做 “Figma 级编辑器” 的 Canvas 内核
 
 [借助 AI Skills，人人皆可创造](https://www.leaferjs.com/ai/)
 
