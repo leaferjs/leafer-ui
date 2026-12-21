@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.leaferjs.com" target="_blank">
-    <img src="https://www.leaferjs.com/svg/logo/leaf-logo.svg" width=600 alt="LeaferJS" />
+    <img src="https://www.leaferjs.com/svg/logo/mascot-logo.svg" width=600 alt="LeaferJS" />
   </a>
 </p>
 
@@ -127,15 +127,15 @@ LeaferJS 提供高性能、易扩展的图形交互与编辑能力，适用于�
 
 LeaferJS 将 Web 百万级图形交互与编辑的性能上限提升了约一个数量级。
 
-仅需 **1.28 秒** 即可创建 **100 万个可交互矩形**，内存占用仅 **320 MB**，并保持 **60 FPS** 的单元素拖拽体验。
-
 <p align="center">
   <a href="https://www.leaferjs.com/#performance" target="_blank">
-    <img src="https://www.leaferjs.com/image/performance.jpg" alt="LeaferJS 性能对比" />
+    <img src="https://www.leaferjs.com/image/performance.jpg?d=1222" alt="LeaferJS 性能对比" />
   </a>
 </p>
 
-### 100 万个可交互矩形性能对比
+仅需 **1.28 秒** 即可创建 **100 万个可交互矩形**，内存占用仅 **320 MB**，并保持 **60 FPS** 的单元素拖拽体验。
+
+### 100 万个可交互矩形性能对比数据
 
 | 框架 / 技术     | 创建耗时 ↓ |  内存占用 ↓ | 单元素拖拽帧率 ↑ |
 | :-------------- | ---------: | ----------: | ---------------: |
