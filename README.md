@@ -31,15 +31,15 @@
 
 <br/>
 
-# LeaferJS
+# 🌿 LeaferJS
 
-** 好用的 Canvas 引擎 - 轻松构建可交互、可编辑的图形应用**
+**✨ 好用的 Canvas 引擎 - 轻松构建可交互、可编辑的图形应用**
 
 LeaferJS 是一款免费开源、高性能、好用的 Canvas 引擎，可瞬间创建百万级图形，轻松构建可交互、可编辑的图形应用。AI 时代的无限画布引擎，借助 AI，人人皆可创造。Leafer 适用于 AI 无限画布、AI 设计工具、AI 视频创作（短剧、漫剧）、图形编辑、小游戏、互动应用、工业可视化等场景。
 
-[借助 AI Skills， 人人皆可创造](https://www.leaferjs.com/ai/)
+[借助 AI Skills， 人人皆可创造 →](https://www.leaferjs.com/ai/)
 
-## AI 时代的无限画布引擎
+## 🪄 AI 时代的无限画布引擎
 
 轻松开发类似 Lovart、LibTV、TapNow 等无限画布创意产品
 
@@ -50,6 +50,8 @@ LeaferJS 是一款免费开源、高性能、好用的 Canvas 引擎，可瞬间
 </p>
 
 Leafer 致力于打造前沿的 2D 和未来的 3D 引擎技术，希望创造一套简洁、开放、现代化的 UI 绘图标准，让开发者能够快速地构建 AI 时代的网页、应用、设计、画布、游戏和动画等可视化工具。推动下一代更具个性化的 Figma、Miro、Notion、Unity、Adobe、Canva、Webflow 等创新产品诞生，激发更多创意技术与应用，让每个人都能借助 AI，创造出符合自身需求的工具。
+
+<br/>
 
 <p align="center">
   <a href="https://www.bilibili.com/video/BV1E56vBwEiB" target="_blank">
