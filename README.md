@@ -37,12 +37,23 @@
 
 # LeaferJS
 
-LeaferJS（简称 Leafer）是一款免费开源、高性能、**好用的 Canvas 引擎**，可瞬间创建百万级图形，**轻松构建可交互、可编辑的图形应用**。Leafer 适用于 AI 无限画布、AI 设计工具、AI 视频创作（短剧、漫剧）、图形编辑、小游戏、互动应用、工业可视化等场景。
+LeaferJS（简称 Leafer）是一款免费开源、高性能、好用的 Canvas 引擎，可瞬间创建百万级图形，轻松构建可交互、可编辑的图形应用。适用于 AI 无限画布、AI 设计工具、AI 视频创作（短剧、漫剧）、图形编辑、小游戏、互动应用、工业可视化等场景。
 
 👉 在浏览器里 “跑得动 100 万个图形” 的 Canvas 引擎  
 👉 可以做 “Figma 级编辑器” 的 Canvas 内核
 
 [借助 AI Skills，人人皆可创造](https://www.leaferjs.com/ai/)
+
+## 🎬 视频介绍
+
+<p align="center">
+  <a href="https://www.bilibili.com/video/BV1E56vBwEiB" target="_blank">
+    <img src="https://www.leaferjs.com/image/video/leaferjs.jpg?d=1126" alt="LeaferJS 视频介绍" />
+  </a>
+</p>
+<p align="center">
+<b>极致性能 · 极低内存 · 类 DOM API · 图形编辑 · 跨平台 · 零依赖 · 轻量 (70KB min+gzip)</b>
+</p>
 
 ## 🪄 AI 时代的无限画布引擎
 
@@ -57,17 +68,6 @@ LeaferJS（简称 Leafer）是一款免费开源、高性能、**好用的 Canva
 Leafer 致力于打造前沿的 2D 和未来的 3D 引擎技术，希望创造一套简洁、开放、现代化的 UI 绘图标准，让开发者能够快速地构建 AI 时代的网页、应用、设计、画布、游戏和动画等可视化工具。
 
 推动下一代更具个性化的 Figma、Miro、Notion、Unity、Adobe、Canva、Webflow 等创新产品诞生，激发更多创意技术与应用，让每个人都能借助 AI，创造出符合自身需求的工具。
-
-## 🎬 视频介绍
-
-<p align="center">
-  <a href="https://www.bilibili.com/video/BV1E56vBwEiB" target="_blank">
-    <img src="https://www.leaferjs.com/image/video/leaferjs.jpg?d=1126" alt="LeaferJS 视频介绍" />
-  </a>
-</p>
-<p align="center">
-<b>极致性能 · 极低内存 · 类 DOM API · 图形编辑 · 跨平台 · 零依赖 · 轻量 (70KB min+gzip)</b>
-</p>
 
 ## 🛠️ 快速上手
 
@@ -101,7 +101,7 @@ leafer.add(rect)
 
 ## 🌈 产品案例
 
-下面是 [Leafer 森林](https://www.leafer.pro) 中社区创作者分享的部分作品，其中不少是借助 AI 开发出来的：
+Leafer 不仅能用来实现一些有趣的创意，也能支撑更复杂、更专业的 [软件产品](https://www.leaferjs.com/#excellent-product)，下面是 [Leafer 森林](https://www.leafer.pro) 中社区创作者分享的部分作品，其中不少是借助 AI 开发出来的：
 
 <p align="center">
   <a href="https://www.leafer.pro" target="_blank">
@@ -109,17 +109,9 @@ leafer.add(rect)
   </a>
 </p>
 
-Leafer 不仅能用来实现一些有趣的创意，也能支撑更复杂、更专业的软件产品：
-
-<p align="center">
-  <a href="https://www.leaferjs.com/#excellent-product" target="_blank">
-    <img src="https://www.leaferjs.com/ui/image/blog/20261204/2.jpg" alt="LeaferJS 优秀产品案例" />
-  </a>
-</p>
-
 我们希望让每一个基于 LeaferJS 创造的作品都有机会被更多人看见，欢迎提交你的作品，一起丰富这片开源森林。
 
-[探索 Leafer 森林 · 提交作品](https://www.leafer.pro)
+[探索 Leafer 森林](https://www.leafer.pro) | [提交作品](https://www.leafer.pro/author/apply/)
 
 ## 🎨 应用场景
 
