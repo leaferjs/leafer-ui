@@ -73,27 +73,59 @@ Leafer 致力于打造前沿的 2D 和未来的 3D 引擎技术，希望创造�
 <b>极致性能 · 极低内存 · 类 DOM API · 图形编辑 · 跨平台 · 零依赖 · 轻量 (70KB min+gzip)</b>
 </p>
 
+## 🛠️ 快速上手
+
+```sh
+npm install leafer-ui
+
+# 需使用插件时，推荐同时安装跨平台核心包，防止出现更新版本不同步问题
+npm install leafer-ui @leafer-ui/core @leafer-ui/draw
+```
+
+```ts
+import { Leafer, Rect } from 'leafer-ui'
+
+// 创建一个自适应窗口的交互应用
+const leafer = new Leafer({ view: window })
+
+// 创建一个可以被拖拽的矩形
+const rect = new Rect({
+  x: 100,
+  y: 100,
+  width: 200,
+  height: 200,
+  fill: '#32cd79',
+  draggable: true,
+})
+
+leafer.add(rect)
+```
+
+[在线运行示例](https://www.leaferjs.com/examples/#official%2Fstart%2Fcreate.ts) | [图形编辑示例](https://www.leaferjs.com/examples/#official%2Fplugin%2Feditor%2Fframe%2Ftransparent.ts)
+
 ## 🌈 产品案例
 
-下面是社区成员分享的部分作品，其中不少是借助 AI 开发出来的：
+下面是 Leafer 森林中社区成员分享的部分作品，其中不少是借助 AI 开发出来的：
 
 <p align="center">
   <a href="https://www.leafer.pro" target="_blank">
-    <img src="https://www.leaferjs.com/ui/image/blog/20261204/3.jpg" />
+    <img src="https://www.leaferjs.com/ui/image/blog/20261204/3.jpg" alt="Leafer 森林 · 社区作品" />
   </a>
 </p>
 
-[探索更多社区作品 →](https://www.leafer.pro)
+我们希望让每一个基于 LeaferJS 创造的作品都有机会被更多人看见，欢迎提交你的作品，一起丰富这片开源森林。
+
+[探索 Leafer 森林 · 提交作品 →](https://www.leafer.pro)
 
 Leafer 不仅能用来实现一些有趣的创意，也能支撑更复杂、更专业的软件产品：
 
 <p align="center">
   <a href="https://www.leaferjs.com/#excellent-product" target="_blank">
-    <img src="https://www.leaferjs.com/ui/image/blog/20261204/2.jpg" />
+    <img src="https://www.leaferjs.com/ui/image/blog/20261204/2.jpg" alt="LeaferJS 优秀产品案例" />
   </a>
 </p>
 
-[优秀产品 →](https://www.leaferjs.com/#excellent-product)
+[查看更多优秀产品 →](https://www.leaferjs.com/#excellent-product)
 
 ## 🎨 应用场景
 
@@ -131,36 +163,6 @@ LeaferJS 将 Web 百万级图形交互与编辑的性能上限提升了约一个
 测试环境: 2K屏笔记本 / Chrome V143.0，数据仅供参考，实际表现取决于硬件性能。
 
 [完整性能对比](https://www.leaferjs.com/#performance) | [性能基准测试](https://benchmark.leaferjs.com/leafer/)
-
-## 🛠️ 快速上手
-
-```sh
-npm install leafer-ui
-
-# 需使用插件时，推荐同时安装跨平台核心包，防止出现更新版本不同步问题
-npm install leafer-ui @leafer-ui/core @leafer-ui/draw
-```
-
-```ts
-import { Leafer, Rect } from 'leafer-ui'
-
-// 创建一个自适应窗口的交互应用
-const leafer = new Leafer({ view: window })
-
-// 创建一个可以被拖拽的矩形
-const rect = new Rect({
-  x: 100,
-  y: 100,
-  width: 200,
-  height: 200,
-  fill: '#32cd79',
-  draggable: true,
-})
-
-leafer.add(rect)
-```
-
-[在线运行示例](https://www.leaferjs.com/examples/#official%2Fstart%2Fcreate.ts) | [图形编辑示例](https://www.leaferjs.com/examples/#official%2Fplugin%2Feditor%2Fframe%2Ftransparent.ts)
 
 ## ⚡ 核心能力
 
