@@ -58,7 +58,9 @@ LeaferJS（简称 Leafer）是一款免费开源、高性能、好用的 Canvas 
   </a>
 </p>
 
-Leafer 致力于打造前沿的 2D 和未来的 3D 引擎技术，希望创造一套简洁、开放、现代化的 UI 绘图标准，让开发者能够快速地构建 AI 时代的网页、应用、设计、画布、游戏和动画等可视化工具。推动下一代更具个性化的 Figma、Miro、Notion、Unity、Adobe、Canva、Webflow 等创新产品诞生，激发更多创意技术与应用，让每个人都能借助 AI，创造出符合自身需求的工具。
+Leafer 致力于打造前沿的 2D 和未来的 3D 引擎技术，希望创造一套简洁、开放、现代化的 UI 绘图标准，让开发者能够快速地构建 AI 时代的网页、应用、设计、画布、游戏和动画等可视化工具。
+
+推动下一代更具个性化的 Figma、Miro、Notion、Unity、Adobe、Canva、Webflow 等创新产品诞生，激发更多创意技术与应用，让每个人都能借助 AI，创造出符合自身需求的工具。
 
 <br/>
 
@@ -70,16 +72,6 @@ Leafer 致力于打造前沿的 2D 和未来的 3D 引擎技术，希望创造�
 <p align="center">
 <b>极致性能 · 极低内存 · 类 DOM API · 图形编辑 · 跨平台 · 零依赖 · 轻量 (70KB min+gzip)</b>
 </p>
-
-## 🎨 应用场景
-
-LeaferJS 提供高性能、易扩展的图形交互与编辑能力，适用于多种应用场景：
-
-- 🤖 **AI 场景：** AI 视频创作画布(短剧、漫剧)、AI 无限画布、AI 设计工具、生成式 UI 交互。
-- 🛠️ **生产力工具：** 图形编辑器、在线设计平台（Figma/Canva 类）、电子白板、低代码引擎。
-- 📊 **工业可视化：** 万级节点电力组态、流程图、资产监控、大规模拓扑图。
-- 🎬 **数字内容生成：** 批量生成图片/海报、短视频帧渲染（Node.js 端）、互动 H5。
-- 🎮 **互动应用：** 轻量小游戏、品牌互动应用、高频交互数据大屏。
 
 ## 🌈 产品案例
 
@@ -101,7 +93,17 @@ Leafer 不仅能用来实现一些有趣的创意，也能支撑更复杂、更�
   </a>
 </p>
 
-[查看更多优秀产品 →](https://www.leaferjs.com/#excellent-product)
+[优秀产品 →](https://www.leaferjs.com/#excellent-product)
+
+## 🎨 应用场景
+
+LeaferJS 提供高性能、易扩展的图形交互与编辑能力，适用于多种应用场景：
+
+- 🤖 **AI 场景：** AI 视频创作画布(短剧、漫剧)、AI 无限画布、AI 设计工具、生成式 UI 交互。
+- 🛠️ **生产力工具：** 图形编辑器、在线设计平台（Figma/Canva 类）、电子白板、低代码引擎。
+- 📊 **工业可视化：** 万级节点电力组态、流程图、资产监控、大规模拓扑图。
+- 🎬 **数字内容生成：** 批量生成图片/海报、短视频帧渲染（Node.js 端）、互动 H5。
+- 🎮 **互动应用：** 轻量小游戏、品牌互动应用、高频交互数据大屏。
 
 ## 🔥 性能表现
 
@@ -109,13 +111,13 @@ LeaferJS 将 Web 百万级图形交互与编辑的性能上限提升了约一个
 
 仅需 **1.28 秒** 即可创建 **100 万个可交互矩形**，内存占用仅 **320 MB**，并保持 **60 FPS** 的单元素拖拽体验。
 
-### 100 万个可交互矩形性能对比
-
 <p align="center">
   <a href="https://www.leaferjs.com/#performance" target="_blank">
     <img src="https://www.leaferjs.com//image/performance.jpg" />
   </a>
 </p>
+
+### 100 万个可交互矩形性能对比
 
 | 框架 / 技术     | 创建耗时 ↓ |  内存占用 ↓ | 单元素拖拽帧率 ↑ |
 | :-------------- | ---------: | ----------: | ---------------: |
@@ -129,24 +131,6 @@ LeaferJS 将 Web 百万级图形交互与编辑的性能上限提升了约一个
 测试环境: 2K屏笔记本 / Chrome V143.0，数据仅供参考，实际表现取决于硬件性能。
 
 [完整性能对比](https://www.leaferjs.com/#performance) | [性能基准测试](https://benchmark.leaferjs.com/leafer/)
-
-## ⚡ 核心能力
-
-让复杂的图形开发变得简单，把更多时间留给产品与创意。
-
-- **🌿 简单易用：** 类 DOM API、CSS 风格的属性设计、完善的 TypeScript 类型支持，让图形开发像 Web 开发一样自然。
-- **🚀 高性能渲染：** 局部布局、局部渲染、分层渲染、低内存设计，支持百万级图形交互与编辑。
-- **🖼️ 无限画布：** 视口平移与缩放、视图聚焦、滚动条、固定大小与线宽、元素连线，快速构建无限画布与节点工作流。
-- **🛠️ 专业图形编辑：** 多选、框选、移动、缩放、旋转、倾斜、编组、锁定、层级管理、文字编辑及自定义编辑工具。
-- **🎨 专业图形绘制：** 矢量图形、SVG 路径、自由绘画、多重填充与描边、渐变、内外阴影、滤镜、遮罩、裁剪及擦除。
-- **🧠 统一交互系统：** 事件捕获、冒泡与穿透、像素级命中检测、拖拽、光标、平移、缩放及旋转手势。
-- **📐 现代 UI 布局：** 类 Flex 自动布局、边缘布局、锚点布局、容器嵌套及文本排版。
-- **🎬 动画与状态：** CSS 风格的交互状态、过渡动画、关键帧动画、路径动画、精灵动画及自定义状态。
-- **📄 数据与导出：** 结构化 JSON 数据、JSON 与 SVG 导入导出、多倍高清图片导出。
-- **🌍 跨平台运行：** 统一核心 API，支持 Web、Web Worker、Node.js、微信小程序。
-- **🧩 灵活扩展：** 模块化架构、可插拔的底层渲染设计、自定义元素、插件及编辑工具，丰富的官方与社区插件。
-
-[功能列表详情 →](https://www.leaferjs.com/#different) | [在线体验 →](https://www.leaferjs.com/examples/)
 
 ## 🛠️ 快速上手
 
@@ -178,6 +162,24 @@ leafer.add(rect)
 
 [在线运行示例](https://www.leaferjs.com/examples/#official%2Fstart%2Fcreate.ts) | [图形编辑示例](https://www.leaferjs.com/examples/#official%2Fplugin%2Feditor%2Fframe%2Ftransparent.ts)
 
+## ⚡ 核心能力
+
+让复杂的图形开发变得简单，把更多时间留给产品与创意。
+
+- **🌿 简单易用：** 类 DOM API、CSS 风格的属性设计、完善的 TypeScript 类型支持，让图形开发像 Web 开发一样自然。
+- **🚀 高性能渲染：** 局部布局、局部渲染、分层渲染、低内存设计，支持百万级图形交互与编辑。
+- **🖼️ 无限画布：** 视口平移与缩放、视图聚焦、滚动条、固定大小与线宽、元素连线，快速构建无限画布与节点工作流。
+- **🛠️ 专业图形编辑：** 多选、框选、移动、缩放、旋转、倾斜、编组、锁定、层级管理、文字编辑及自定义编辑工具。
+- **🎨 专业图形绘制：** 矢量图形、SVG 路径、自由绘画、多重填充与描边、渐变、内外阴影、滤镜、遮罩、裁剪及擦除。
+- **🧠 统一交互系统：** 事件捕获、冒泡与穿透、像素级命中检测、拖拽、光标、平移、缩放及旋转手势。
+- **📐 现代 UI 布局：** 类 Flex 自动布局、边缘布局、锚点布局、容器嵌套及文本排版。
+- **🎬 动画与状态：** CSS 风格的交互状态、过渡动画、关键帧动画、路径动画、精灵动画及自定义状态。
+- **📄 数据与导出：** 结构化 JSON 数据、JSON 与 SVG 导入导出、多倍高清图片导出。
+- **🌍 跨平台运行：** 统一核心 API，支持 Web、Web Worker、Node.js、微信小程序。
+- **🧩 灵活扩展：** 模块化架构、可插拔的底层渲染设计、自定义元素、插件及编辑工具，丰富的官方与社区插件。
+
+[功能列表详情 →](https://www.leaferjs.com/#different) | [在线体验 →](https://www.leaferjs.com/examples/)
+
 ## 🤖 借助 AI，人人皆可创造
 
 LeaferJS 简洁易用的 API、结构化的图形数据与完善的图形编辑能力，让 AI 能够轻松创建、理解和编辑图形应用。
@@ -201,21 +203,36 @@ LeaferJS 简洁易用的 API、结构化的图形数据与完善的图形编辑�
 
 ## 📦 项目架构
 
-LeaferJS 采用多仓库、模块化架构，核心逻辑、UI 表现及扩展能力相互解耦。
+LeaferJS 采用多场景、跨平台、模块化的架构设计，将核心引擎、UI 表现、场景能力与平台实现相互解耦，支持按需组合与灵活扩展。
 
-| 仓库名称      | 功能描述                     | 开源地址                                        |
-| :------------ | :--------------------------- | :---------------------------------------------- |
-| **LeaferJS**  | 主集成仓库，支持直接运行代码 | [GitHub](https://github.com/leaferjs/LeaferJS)  |
-| **leafer**    | 引擎核心仓库                 | [GitHub](https://github.com/leaferjs/leafer)    |
-| **leafer-ui** | UI 表现层仓库                | [GitHub](https://github.com/leaferjs/leafer-ui) |
-| **leafer-in** | 官方插件仓库                 | [GitHub](https://github.com/leaferjs/leafer-in) |
-| **leafer-x**  | 社区插件提交/展示仓库        | [GitHub](https://github.com/leaferjs/leafer-x)  |
-| **test**      | 自动化测试仓库               | [GitHub](https://github.com/leaferjs/test)      |
-| **code**      | 示例代码仓库                 | [GitHub](https://github.com/leaferjs/code)      |
-| **docs**      | 在线文档仓库                 | [GitHub](https://github.com/leaferjs/docs)      |
-| **leafer-ai** | Skills 仓库                  | [GitHub](https://github.com/leaferjs/leafer-ai) |
+### 多场景架构
 
-[了解 LeaferJS 的技术架构](https://www.leaferjs.com/ui/blog/2026-12-10.html)
+基于统一的核心引擎，针对不同应用场景提供不同的能力组合，让开发者能够轻松构建各类图形应用，也可以通过插件组合构建自己的场景。
+
+| 场景包            | 功能定位           | 典型应用场景                        | 开源地址                                            |
+| :---------------- | :----------------- | :---------------------------------- | :-------------------------------------------------- |
+| **leafer-draw**   | 轻量级图形绘制     | 海报、插图、图表、动画播放          | [GitHub](https://github.com/leaferjs/leafer-draw)   |
+| **leafer-ui**     | 图形绘制与交互     | 互动应用、工业可视化、可视化 UI     | [GitHub](https://github.com/leaferjs/leafer-ui)     |
+| **leafer-editor** | 专业图形交互与编辑 | AI 无限画布、设计工具、白板、流程图 | [GitHub](https://github.com/leaferjs/leafer-editor) |
+| **leafer-game**   | 游戏与动画交互     | 小游戏、互动娱乐、创意动画          | [GitHub](https://github.com/leaferjs/leafer-game)   |
+
+### 多仓库架构
+
+LeaferJS 采用多仓库协同开发模式，各模块职责清晰，便于独立研发、测试、维护与扩展。
+
+| 仓库名称      | 功能描述                                       | 开源地址                                        |
+| :------------ | :--------------------------------------------- | :---------------------------------------------- |
+| **LeaferJS**  | 主集成仓库，支持本地开发、运行示例与自定义打包 | [GitHub](https://github.com/leaferjs/LeaferJS)  |
+| **leafer**    | 引擎核心仓库，提供底层图形引擎能力             | [GitHub](https://github.com/leaferjs/leafer)    |
+| **leafer-ui** | UI 表现层仓库，提供图形绘制与交互能力          | [GitHub](https://github.com/leaferjs/leafer-ui) |
+| **leafer-in** | 官方插件仓库，提供丰富的扩展能力               | [GitHub](https://github.com/leaferjs/leafer-in) |
+| **leafer-x**  | 社区插件提交与展示仓库                         | [GitHub](https://github.com/leaferjs/leafer-x)  |
+| **test**      | 自动化测试仓库                                 | [GitHub](https://github.com/leaferjs/test)      |
+| **code**      | 示例代码仓库                                   | [GitHub](https://github.com/leaferjs/code)      |
+| **docs**      | 在线文档仓库                                   | [GitHub](https://github.com/leaferjs/docs)      |
+| **leafer-ai** | AI Skills 仓库                                 | [GitHub](https://github.com/leaferjs/leafer-ai) |
+
+[了解 LeaferJS 的技术架构 →](https://www.leaferjs.com/ui/blog/2026-12-10.html)
 
 ## 🌟 五年打磨，初心不变
 
