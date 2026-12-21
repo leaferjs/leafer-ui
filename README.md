@@ -44,7 +44,7 @@ LeaferJS（简称 Leafer）是一款免费开源、高性能、好用的 Canvas 
 **👉 在浏览器里 “跑得动 100 万个图形” 的 Canvas 引擎**  
 **👉 可以做 “Figma 级编辑器” 的 Canvas 内核**
 
-[借助 AI Skills， 人人皆可创造 →](https://www.leaferjs.com/ai/)
+[借助 AI Skills， 人人皆可创造](https://www.leaferjs.com/ai/)
 
 ## 🪄 AI 时代的无限画布引擎
 
@@ -115,7 +115,7 @@ leafer.add(rect)
 
 我们希望让每一个基于 LeaferJS 创造的作品都有机会被更多人看见，欢迎提交你的作品，一起丰富这片开源森林。
 
-[探索 Leafer 森林 · 提交作品 →](https://www.leafer.pro)
+[探索 Leafer 森林 · 提交作品](https://www.leafer.pro)
 
 Leafer 不仅能用来实现一些有趣的创意，也能支撑更复杂、更专业的软件产品：
 
@@ -125,7 +125,7 @@ Leafer 不仅能用来实现一些有趣的创意，也能支撑更复杂、更�
   </a>
 </p>
 
-[查看更多优秀产品 →](https://www.leaferjs.com/#excellent-product)
+[查看更多优秀产品](https://www.leaferjs.com/#excellent-product)
 
 ## 🎨 应用场景
 
@@ -180,7 +180,7 @@ LeaferJS 将 Web 百万级图形交互与编辑的性能上限提升了约一个
 - **🌍 跨平台运行：** 统一核心 API，支持 Web、Web Worker、Node.js、微信小程序。
 - **🧩 灵活扩展：** 模块化架构、可插拔的底层渲染设计、自定义元素、插件及编辑工具，丰富的官方与社区插件。
 
-[功能列表详情 →](https://www.leaferjs.com/#different) | [在线体验 →](https://www.leaferjs.com/examples/)
+[功能列表详情](https://www.leaferjs.com/#different) | [在线体验](https://www.leaferjs.com/examples/)
 
 ## 🤖 借助 AI，人人皆可创造
 
@@ -226,13 +226,13 @@ LeaferJS 采用多仓库协同开发模式，各模块职责清晰，便于独�
 | **docs**      | 在线文档仓库                                   | [GitHub](https://github.com/leaferjs/docs)      |
 | **leafer-ai** | AI Skills 仓库                                 | [GitHub](https://github.com/leaferjs/leafer-ai) |
 
-[了解 LeaferJS 的技术架构 →](https://www.leaferjs.com/ui/blog/2026-12-10.html)
+[了解 LeaferJS 的技术架构](https://www.leaferjs.com/ui/blog/2026-12-10.html)
 
 ## 🌟 五年打磨，初心不变
 
 LeaferJS [始于 2021 年](https://www.leaferjs.com/ui/blog/2023-06-28.html)，是一款历经五年持续研发与打磨的原创开源图形引擎。我们致力于把“图形系统底座”这件事标准化，让开发者专注产品创意，而非底层实现。
 
-**如果你支持原创，请为我们点亮一颗 Star！**
+**如果你喜欢 LeaferJS，请为我们点亮一颗 Star！**
 
 <div style="display:flex; gap: 12px">
 <a target="_blank" href="https://github.com/leaferjs/leafer-ui" aria-label="github"  rel="noopener">
@@ -250,7 +250,8 @@ LeaferJS [始于 2021 年](https://www.leaferjs.com/ui/blog/2023-06-28.html)，�
 
 - **LeaferJS 永久开源（MIT）：** 核心引擎与开源插件始终保持免费开源、可商用，能够满足绝大多数项目需求，让开发者拥有安全、可控、可持续的技术选择。
 - **[PxGrow SDK](https://www.pxgrow.com/) 提供可选商业扩展：** 专注于解决企业级图形应用中的复杂业务难题，包括专业图形编辑套件与特殊场景下的高性能解决方案，帮助企业降低研发成本与技术风险，加速产品研发。
-- **良性循环与长期主义：** 开发者因开源受益，企业因商业能力提效，而商业支持又持续推动 LeaferJS 的发展与创新，形成开放、透明、可持续的发展循环。
+
+每一份对 PxGrow 的支持，都在推动 LeaferJS 开源生态的持续发展，让更多人受益于优秀的图形技术。
 
 ## 📝 最新博客
 
