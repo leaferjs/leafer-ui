@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.leaferjs.com" target="_blank">
-    <img src="https://www.leaferjs.com/svg/logo/deer-logo.svg" title="LeaferJS" />
+    <img src="https://www.leaferjs.com/svg/logo/leaf-logo.svg" width=500 title="LeaferJS" />
   </a>
 </p>
 
