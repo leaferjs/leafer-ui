@@ -23,7 +23,7 @@
 
 <div align="center">
 
-[LeaferJS 官网](https://www.leaferjs.com) | [Leafer 森林](https://www.leafer.pro) | [文档](https://www.leaferjs.com/ui/guide/) | [示例](https://www.leaferjs.com/examples/) | [博客](https://www.leaferjs.com/#blog) | [Skills](https://www.leaferjs.com/ai/#start) | [MCP](https://context7.com/leaferjs/ai-docs?tab=skills) | [Ask AI](https://context7.com/leaferjs/ai-docs?tab=chat)
+[LeaferJS 官网](https://www.leaferjs.com) | [Leafer 森林](https://www.leafer.pro) | [文档](https://www.leaferjs.com/ui/guide/) | [示例](https://www.leaferjs.com/examples/) | [博客](https://www.leaferjs.com/#blog) | [Skills](https://github.com/leaferjs/leafer-ai) | [MCP](https://context7.com/leaferjs/ai-docs?tab=skills) | [Ask AI](https://context7.com/leaferjs/ai-docs?tab=chat)
 
 </div>
 
@@ -184,14 +184,14 @@ LeaferJS 将 Web 百万级图形交互与编辑的性能上限提升了约一个
 
 LeaferJS 简洁易用的 API、结构化的图形数据与完善的图形编辑能力，让 AI 能够轻松创建、理解和编辑图形应用。
 
-- **高性能画布：** 高效承载 AI 生成的大量图形内容。
-- **结构化图形：** 让 AI 像操作 DOM 一样创建和编辑图形。
-- **专业编辑能力：** 让 AI 生成的内容能够继续交互、编辑与精修。
-- **AI 开发支持：** 提供 Skills、MCP 及 AI 文档问答，帮助 AI 更准确地理解和使用 LeaferJS。
+- **🚀 高性能画布：** 高效承载 AI 生成的大量图形内容。
+- **🧩 结构化图形：** 让 AI 像操作 DOM 一样创建和编辑图形。
+- **🛠️ 专业编辑能力：** 让 AI 生成的内容能够继续交互、编辑与精修。
+- **✨ AI 开发支持：** 提供 Skills、MCP 及 AI 文档问答，帮助 AI 更准确地理解和使用 LeaferJS。
 
 无论你是专业开发者，还是不懂编程的创作者，都可以借助 AI 与 LeaferJS，将自己的创意变成真正可用的产品。
 
-[AI 开发指南](https://www.leaferjs.com/ai/) | [Skills](https://www.leaferjs.com/ai/#start) | [MCP](https://context7.com/leaferjs/ai-docs?tab=skills) | [Ask AI](https://context7.com/leaferjs/ai-docs?tab=chat)
+[AI 开发指南](https://www.leaferjs.com/ai/) | [Skills](https://github.com/leaferjs/leafer-ai) | [MCP](https://context7.com/leaferjs/ai-docs?tab=skills) | [Ask AI](https://context7.com/leaferjs/ai-docs?tab=chat)
 
 ## 📦 项目架构
 
@@ -232,7 +232,7 @@ LeaferJS [始于 2021 年](https://www.leaferjs.com/ui/blog/2023-06-28.html)，�
 
 - 🌟 **Star 仓库：** 你的认可对我们至关重要。
 - 🐞 **提交反馈：** 每一个 Issue 都是我们进步的机会。
-- 🤝 [**加入社区：**](https://www.leaferjs.com/#contact) 与社区开发者共同探索 Web 图形技术。
+- 🤝 **[加入社区](https://www.leaferjs.com/#contact)：** 与社区开发者共同探索 Web 图形技术。
 
 **如果你喜欢 LeaferJS，请为我们点亮一颗 Star！**
 
@@ -246,19 +246,20 @@ LeaferJS [始于 2021 年](https://www.leaferjs.com/ui/blog/2023-06-28.html)，�
 
 我们希望让每一位开发者都能自由地使用优秀的图形技术，同时帮助有更高需求的企业快速构建专业级图形产品。
 
-- **LeaferJS 永久开源（MIT）：** 核心引擎与开源插件始终保持免费开源、可商用，能够满足绝大多数项目需求，让开发者拥有安全、可控、可持续的技术选择。
+- **LeaferJS 永久开源（MIT）：** 核心引擎与开源插件始终保持免费开源、可商用，不限制个人或企业的使用规模，可独立用于构建完整的图形应用，让开发者拥有安全、可控、可持续的技术选择。
 - **[PxGrow SDK](https://www.pxgrow.com/) 提供可选商业扩展：** 专注于解决企业级图形应用中的复杂业务难题，包括专业图形编辑套件与特殊场景下的高性能解决方案，帮助企业降低研发成本与技术风险，加速产品研发。
+
+**LeaferJS 的使用不依赖任何商业插件，开发者可以根据实际业务需求自由选择。**
 
 每一份对 PxGrow 的支持，都在推动 LeaferJS 开源生态的持续发展，让更多人受益于优秀的图形技术。
 
 ## 📬 联系我们
 
-欢迎与我们交流技术、分享创意、探讨商业合作，一起探索图形技术的更多可能。
+欢迎与我们交流技术、分享创意，一起探索图形技术的更多可能。
 
 - **技术交流：** [加入社区](https://www.leaferjs.com/#contact)
 - **问题反馈：** [GitHub Issues](https://github.com/leaferjs/leafer-ui/issues)
 - **作品分享：** [Leafer 森林](https://www.leafer.pro)
-- **企业服务：** [PxGrow 官网](https://www.pxgrow.com/)
 - **联系邮箱：** [leaferjs@163.com](mailto:leaferjs@163.com)
 
 ## 📝 最新博客
