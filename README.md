@@ -233,7 +233,7 @@ LeaferJS [始于 2021 年](https://www.leaferjs.com/ui/blog/2023-06-28.html)，�
 - 🐞 **提交反馈：** 每一个 Issue 都是我们进步的机会。
 - 🤝 **加入社区：** 与社区开发者共同探索 Web 图形技术的极限。
 
-## 最新博客
+## 📝 最新博客
 
 - [【线下分享】一个人创业五年，从开源到服务大厂](https://www.leaferjs.com/ui/blog/2026-12-15.html)
 
@@ -245,7 +245,7 @@ LeaferJS [始于 2021 年](https://www.leaferjs.com/ui/blog/2023-06-28.html)，�
 
 [更多博客](https://www.leaferjs.com/#blog)
 
-## 参与贡献
+## 🤝 参与贡献
 
 当你使用 LeaferJS 时, 你就已成为了 这个充满活力的大家庭 的一员，踏入这座建设中的“技术城堡”。只有通过每位成员的热情参与与贡献，这座城堡才能逐步走向完善。
 
@@ -255,7 +255,7 @@ LeaferJS [始于 2021 年](https://www.leaferjs.com/ui/blog/2023-06-28.html)，�
 
 [提问的智慧](https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way/blob/main/README-zh_CN.md#%E6%8F%90%E9%97%AE%E7%9A%84%E6%99%BA%E6%85%A7)
 
-## 致谢贡献者
+## ❤️ 致谢贡献者
 
 [每一位参与开源森林的创作者](https://www.leafer.pro/#creator)
 
@@ -263,11 +263,11 @@ LeaferJS [始于 2021 年](https://www.leaferjs.com/ui/blog/2023-06-28.html)，�
 
 [早期参与生态的社区成员](https://www.leaferjs.com/ui/contribute/)
 
-## 致谢赞助商
+## ☕ 致谢赞助商
 
 [每一位参与赞助过我们的用户](https://www.leaferjs.com/#footer-sponsor)
 
-## License
+## 📄 License
 
 MIT 开源许可协议，可以免费使用，且能用于商业场景。
 
