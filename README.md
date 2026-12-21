@@ -48,8 +48,6 @@ LeaferJS（简称 Leafer）是一款免费开源、高性能、**好用的 Canva
 
 轻松开发类似 Lovart、LibTV、TapNow 等无限画布创意产品。
 
-<br/>
-
 <p align="center">
   <a href="https://www.bilibili.com/video/BV1E56vBwEiB" target="_blank">
     <img src="https://www.leaferjs.com/svg/leaferjs.svg?d=1212" alt="LeaferJS 发展路线" />
