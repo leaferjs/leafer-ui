@@ -35,7 +35,7 @@
 
 <div align="center">
 
-免费开源可商用 · 5 年以上持续研发 · 数十万开发者使用 · 百万级图形交互
+免费开源可商用 · 5 年+ 持续研发 · 数十万开发者使用 · 百万级图形交互
 
 </div>
 
@@ -77,11 +77,6 @@ Leafer 致力于打造前沿的 2D 和未来的 3D 引擎技术，希望创造�
 
 ```sh
 npm install leafer-ui
-```
-
-```sh
-# 需使用插件时，推荐同时安装跨平台核心包，防止出现更新版本不同步问题
-npm install leafer-ui @leafer-ui/core @leafer-ui/draw
 ```
 
 ```ts
@@ -175,13 +170,19 @@ LeaferJS 简洁易用的 API、结构化的图形数据与完善的图形编辑�
 
 ## 🌈 产品案例
 
-Leafer 不仅能用来实现一些有趣的创意，也能支撑更复杂、更专业的 [软件产品](https://www.leaferjs.com/#excellent-product)。
-
 下面是 [Leafer 森林](https://www.leafer.pro) 中社区创作者分享的部分作品，其中不少是借助 AI 开发出来的：
 
 <p align="center">
   <a href="https://www.leafer.pro" target="_blank">
     <img src="https://www.leaferjs.com/ui/image/blog/20261204/3.jpg" alt="Leafer 森林 · 社区作品" />
+  </a>
+</p>
+
+Leafer 不仅能用来实现一些有趣的创意，也能支撑更复杂、更专业的 [软件产品](https://www.leaferjs.com/#excellent-product)：
+
+<p align="center">
+  <a href="https://www.leaferjs.com/#excellent-product" target="_blank">
+    <img src="https://www.leaferjs.com/ui/image/blog/20261204/2.jpg" alt="LeaferJS · 专业软件产品案例" />
   </a>
 </p>
 
@@ -223,6 +224,8 @@ LeaferJS 采用多仓库协同开发模式，各模块职责清晰，便于独�
 [了解 LeaferJS 的技术架构](https://www.leaferjs.com/ui/blog/2026-12-10.html)
 
 ## 🌟 始于热爱，持续生长
+
+**一个没有向困境低头的人，用热爱创造了 LeaferJS。**
 
 LeaferJS [始于 2021 年](https://www.leaferjs.com/ui/blog/2023-06-28.html)，是一款历经五年多持续研发与打磨的原创开源图形引擎。我们致力于推动图形系统底座的标准化，让开发者专注于产品与创意，而非底层实现。
 
@@ -270,11 +273,8 @@ LeaferJS [始于 2021 年](https://www.leaferjs.com/ui/blog/2023-06-28.html)，�
 ## 📝 最新博客
 
 - [LeaferJS 架构揭秘：一款专业图形引擎是如何设计出来的？](https://www.leaferjs.com/ui/blog/2026-12-10.html)
-
 - [LeaferJS 五年打磨，已成熟稳定，有 WorkBuddy 即可创作](https://www.leaferjs.com/ui/blog/2026-12-04.html)
-
 - [LeaferJS WebGPU 提案：挑战千万级图形实时渲染与编辑！](https://www.leaferjs.com/ui/blog/2026-12-02.html)
-
 - [更多博客](https://www.leaferjs.com/#blog)
 
 ## 🤝 参与贡献
@@ -284,22 +284,17 @@ LeaferJS [始于 2021 年](https://www.leaferjs.com/ui/blog/2023-06-28.html)，�
 无论是分享作品、反馈问题，还是贡献代码，每一份参与都在让 LeaferJS 变得更好。期待我们一起建设这片开源森林，让它不断生长。
 
 - [提交你的作品](https://www.leafer.pro/author/apply/)
-
 - [代码提交规范](https://github.com/leaferjs/leafer-ui/blob/main/contributor/COMMIT_CONVENTION.md)
-
 - [社区行为准则](https://github.com/leaferjs/leafer-ui/blob/main/contributor/CODE_OF_CONDUCT.md)
 
-## ❤️ 致谢贡献者
+## ❤️ 致谢
+
+感谢每一位参与 LeaferJS 开源生态建设的朋友，是你们让这片开源森林不断生长。
 
 - [每一位参与开源森林的创作者](https://www.leafer.pro/#creator)
-
-- [每一位贡献代码的社区成员](https://github.com/leaferjs/leafer-ui/graphs/contributors)
-
-- [早期参与生态的社区成员](https://www.leaferjs.com/ui/contribute/)
-
-## ☕ 致谢赞助者
-
 - [每一位支持过我们的赞助者](https://www.leaferjs.com/#footer-sponsor)
+- [每一位贡献代码的社区成员](https://github.com/leaferjs/leafer-ui/graphs/contributors)
+- [早期参与生态的社区成员](https://www.leaferjs.com/ui/contribute/)
 
 ## 📄 License
 
