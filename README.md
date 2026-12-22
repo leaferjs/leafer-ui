@@ -14,6 +14,14 @@
 
 <div align="center">
 
+<b style="font-size: 28px">好用的 Canvas 引擎</b>
+
+<span style="font-size: 16px">轻松构建可交互、可编辑的图形应用</span>
+
+</div>
+
+<div align="center">
+
 [![GitHub Stars](https://img.shields.io/github/stars/leaferjs/leafer-ui?style=flat-square&label=Stars&color=ffd700)](https://github.com/leaferjs/leafer-ui/stargazers)
 [![NPM Downloads](https://img.shields.io/npm/dm/@leafer-ui/draw?style=flat-square&color=32cd79)](https://www.npmjs.com/package/@leafer-ui/draw)
 [![GitHub Release](https://img.shields.io/github/v/release/leaferjs/leafer-ui)](https://github.com/leaferjs/leafer-ui/releases)
@@ -34,10 +42,9 @@
 </div>
 
 <br/>
+<br/>
 
 # LeaferJS
-
-**好用的 Canvas 引擎 - 轻松构建可交互、可编辑的图形应用，AI 时代的无限画布引擎**
 
 LeaferJS（简称 Leafer）是一款免费开源、高性能、好用的 Canvas 引擎，可瞬间创建百万级图形，轻松构建可交互、可编辑的图形应用。适用于 AI 无限画布、AI 设计工具、AI 视频创作（短剧、漫剧）、图形编辑、小游戏、互动应用、工业可视化等场景。
 
