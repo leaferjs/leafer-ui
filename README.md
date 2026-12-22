@@ -29,7 +29,7 @@ English | [中文](./README-CN.md)
 
 <div align="center">
 
-<b>An easy-to-use Canvas engine — build interactive, editable graphics applications with ease</b>
+<b>An easy-to-use Canvas engine for building interactive and editable graphics applications</b>
 
 </div>
 
@@ -52,9 +52,11 @@ LeaferJS (Leafer for short) is a free, open-source, high-performance, easy-to-us
 👉 A Canvas engine that can handle **1 million graphical objects** in the browser  
 👉 A Canvas foundation for building **Figma-class editors**
 
+▶ [YouTube (English)](https://www.youtube.com/watch?v=bJ6fHMQdATs) · [Bilibili (Chinese)](https://www.bilibili.com/video/BV1E56vBwEiB)
+
 <p align="center">
   <a href="https://www.bilibili.com/video/BV1E56vBwEiB" target="_blank">
-    <img src="https://www.leaferjs.com/image/video/leaferjs.jpg?d=1126" alt="LeaferJS video introduction" />
+    <img src="https://www.leaferjs.com/image/video/leaferjs-en.jpg" alt="LeaferJS video introduction" />
   </a>
 </p>
 <p align="center">
