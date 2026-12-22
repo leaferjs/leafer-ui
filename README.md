@@ -1,6 +1,6 @@
 <div align="right">
 
-[English](./README-EN.md) | 中文
+English | [中文](./README-CN.md)
 
 </div>
 
@@ -23,19 +23,19 @@
 
 <div align="center">
 
-[LeaferJS 官网](https://www.leaferjs.com) | [Leafer 森林](https://www.leafer.pro) | [文档](https://www.leaferjs.com/ui/guide/) | [示例](https://www.leaferjs.com/examples/) | [博客](https://www.leaferjs.com/#blog) | [Skills](https://github.com/leaferjs/leafer-ai) | [MCP](https://context7.com/leaferjs/ai-docs?tab=skills) | [Ask AI](https://context7.com/leaferjs/ai-docs?tab=chat)
+[LeaferJS Website](https://www.leaferjs.com) | [Leafer Forest](https://www.leafer.pro) | [Docs](https://www.leaferjs.com/ui/guide/) | [Examples](https://www.leaferjs.com/examples/) | [Blog](https://www.leaferjs.com/#blog) | [Skills](https://github.com/leaferjs/leafer-ai) | [MCP](https://context7.com/leaferjs/ai-docs?tab=skills) | [Ask AI](https://context7.com/leaferjs/ai-docs?tab=chat)
 
 </div>
 
 <div align="center">
 
-<b>好用的 Canvas 引擎 - 轻松构建可交互、可编辑的图形应用</b>
+<b>An easy-to-use Canvas engine — build interactive, editable graphics applications with ease</b>
 
 </div>
 
 <div align="center">
 
-免费开源可商用 · 5 年+ 持续研发 · 数十万开发者使用 · 百万级图形交互
+Free & Open Source · 5+ Years of R&D · Hundreds of Thousands of Developers · 1M Interactive Objects
 
 </div>
 
@@ -43,37 +43,37 @@
 
 # LeaferJS
 
-LeaferJS（简称 Leafer）是一款免费开源、高性能、好用的 Canvas 引擎，可瞬间创建百万级图形，轻松构建可交互、可编辑的图形应用。适用于 AI 无限画布、AI 设计工具、AI 视频创作（短剧、漫剧）、图形编辑、小游戏、互动应用、工业可视化等场景。
+LeaferJS (Leafer for short) is a free, open-source, high-performance, easy-to-use Canvas engine that creates millions of graphical objects in seconds, making it easy to build interactive, editable graphics applications. It is designed for AI infinite canvases, AI design tools, AI video creation (short-form dramas and animated comics), graphics editing, casual games, interactive applications, industrial visualization, and more.
 
-[借助 AI Skills，人人皆可创造](https://www.leaferjs.com/ai/)
+[With AI Skills, anyone can create](https://www.leaferjs.com/ai/)
 
-## 📽️ 百万级图形交互与编辑（视频）
+## 📽️ Million-Object Interaction and Editing (Video)
 
-👉 在浏览器里 “跑得动 100 万个图形” 的 Canvas 引擎  
-👉 可以做 “Figma 级编辑器” 的 Canvas 内核
-
-<p align="center">
-  <a href="https://www.bilibili.com/video/BV1E56vBwEiB" target="_blank">
-    <img src="https://www.leaferjs.com/image/video/leaferjs.jpg?d=1126" alt="LeaferJS 视频介绍" />
-  </a>
-</p>
-<p align="center">
-<b>极致性能 · 极低内存 · 类 DOM API · 图形编辑 · 跨平台 · 零依赖 · 轻量核心 (70KB min+gzip)</b>
-</p>
-
-## 🪄 AI 时代的无限画布引擎
-
-轻松开发类似 Lovart、LibTV、TapNow 等无限画布创意产品。
+👉 A Canvas engine that can handle **1 million graphical objects** in the browser  
+👉 A Canvas foundation for building **Figma-class editors**
 
 <p align="center">
   <a href="https://www.bilibili.com/video/BV1E56vBwEiB" target="_blank">
-    <img src="https://www.leaferjs.com/svg/leaferjs.svg?d=1212" alt="LeaferJS 发展路线" />
+    <img src="https://www.leaferjs.com/image/video/leaferjs.jpg?d=1126" alt="LeaferJS video introduction" />
+  </a>
+</p>
+<p align="center">
+<b>Exceptional performance · Ultra-low memory usage · DOM-like API · Graphics editing · Cross-platform · Zero dependencies · Lightweight core (70 KB min+gzip)</b>
+</p>
+
+## 🪄 The Infinite Canvas Engine for the AI Era
+
+Easily build creative infinite canvas products like Lovart, LibTV, and TapNow.
+
+<p align="center">
+  <a href="https://www.bilibili.com/video/BV1E56vBwEiB" target="_blank">
+    <img src="https://www.leaferjs.com/svg/leaferjs.svg?d=1212" alt="LeaferJS roadmap" />
   </a>
 </p>
 
-Leafer 致力于打造前沿的 2D 和未来的 3D 引擎技术，希望创造一套简洁、开放、现代化的 UI 绘图标准，让开发者能够快速地构建 AI 时代的网页、应用、设计、画布、游戏和动画等可视化工具。我们希望激发更多创新技术与应用的诞生，让每个人都能借助 AI，创造出符合自身需求的专业软件。
+Leafer is dedicated to advancing 2D engine technology and building toward a 3D future. Our vision is to create a simple, open, modern standard for UI graphics, enabling developers to rapidly build visual tools for the AI era, from websites and applications to design tools, canvases, games, and animations. We hope to inspire new technologies and applications, empowering everyone to use AI to create professional software tailored to their own needs.
 
-## 🛠️ 快速上手
+## 🛠️ Quick Start
 
 ```sh
 npm install leafer-ui
@@ -82,10 +82,10 @@ npm install leafer-ui
 ```ts
 import { Leafer, Rect } from 'leafer-ui'
 
-// 创建一个自适应窗口的交互应用
+// Create an interactive application that adapts to the window size
 const leafer = new Leafer({ view: window })
 
-// 创建一个可以被拖拽的矩形
+// Create a draggable rectangle
 const rect = new Rect({
   x: 100,
   y: 100,
@@ -98,155 +98,155 @@ const rect = new Rect({
 leafer.add(rect)
 ```
 
-[在线运行示例](https://www.leaferjs.com/examples/#official%2Fstart%2Fcreate.ts) | [图形编辑示例](https://www.leaferjs.com/examples/#official%2Fplugin%2Feditor%2Fframe%2Ftransparent.ts)
+[Run the example online](https://www.leaferjs.com/examples/#official%2Fstart%2Fcreate.ts) | [Graphics editing example](https://www.leaferjs.com/examples/#official%2Fplugin%2Feditor%2Fframe%2Ftransparent.ts)
 
-## 🎨 应用场景
+## 🎨 Use Cases
 
-LeaferJS 提供高性能、易扩展的图形交互与编辑能力，适用于多种应用场景：
+LeaferJS provides high-performance, extensible graphics interaction and editing capabilities for a wide range of applications:
 
-- 🤖 **AI 场景：** AI 视频创作画布（短剧、漫剧）、AI 无限画布、AI 设计工具、生成式 UI 交互。
-- 🛠️ **生产力工具：** 图形编辑器、在线设计平台（Figma/Canva 类）、电子白板、低代码引擎。
-- 📊 **工业可视化：** 万级节点电力组态、流程图、资产监控、大规模拓扑图。
-- 🎬 **数字内容生成：** 批量生成图片/海报、短视频帧渲染（Node.js 端）、互动 H5。
-- 🎮 **互动应用：** 轻量小游戏、品牌互动应用、高频交互数据大屏。
+- 🤖 **AI applications:** AI video creation canvases (short-form dramas and animated comics), AI infinite canvases, AI design tools, and interactive generative UIs.
+- 🛠️ **Productivity tools:** Graphics editors, online design platforms (like Figma and Canva), whiteboards, and low-code engines.
+- 📊 **Industrial visualization:** Power system visualization with tens of thousands of nodes, flowcharts, asset monitoring, and large-scale topology diagrams.
+- 🎬 **Digital content generation:** Batch image and poster generation, video frame rendering in Node.js, and interactive HTML5 experiences.
+- 🎮 **Interactive applications:** Casual games, interactive brand experiences, and highly interactive large-screen data dashboards.
 
-## 🔥 性能表现（图形交互与编辑）
+## 🔥 Performance (Graphics Interaction and Editing)
 
-LeaferJS 将 Web 百万级图形交互与编辑的性能上限提升了约一个数量级。
+LeaferJS raises the performance ceiling for million-object graphics interaction and editing on the web by roughly an order of magnitude.
 
 <p align="center">
   <a href="https://www.leaferjs.com/#performance" target="_blank">
-    <img src="https://www.leaferjs.com/image/performance.jpg?d=1222" alt="LeaferJS 性能对比" />
+    <img src="https://www.leaferjs.com/image/performance.jpg?d=1222" alt="LeaferJS performance comparison" />
   </a>
 </p>
 
-仅需 **1.28 秒** 即可创建 **100 万个可交互矩形**，内存占用仅 **320 MB**，并保持 **60 FPS** 的单元素拖拽体验。
+Create **1 million interactive rectangles** in just **1.28 seconds**, using only **320 MB** of memory, while maintaining **60 FPS** when dragging an individual object.
 
-### 100 万个可交互矩形性能对比数据
+### Benchmark: 1 Million Interactive Rectangles
 
-| 框架 / 技术     | 创建耗时 ↓ |  内存占用 ↓ | 单元素拖拽帧率 ↑ |
-| :-------------- | ---------: | ----------: | ---------------: |
-| **🌿 LeaferJS** | **1.28 s** | **0.32 GB** |       **60 FPS** |
-| SVG             |     5.83 s |     2.67 GB |            4 FPS |
-| HTML            |     9.45 s |     2.24 GB |            1 FPS |
-| PixiJS          |     9.91 s |     3.17 GB |            1 FPS |
-| Konva.js        |    15.93 s |     4.46 GB |            0 FPS |
-| Fabric.js       |    41.33 s |     8.17 GB |            0 FPS |
+| Framework / Technology | Creation Time ↓ | Memory Usage ↓ | Single-Object Drag FPS ↑ |
+| :--------------------- | --------------: | -------------: | -----------------------: |
+| **🌿 LeaferJS**        |      **1.28 s** |    **0.32 GB** |               **60 FPS** |
+| SVG                    |          5.83 s |        2.67 GB |                    4 FPS |
+| HTML                   |          9.45 s |        2.24 GB |                    1 FPS |
+| PixiJS                 |          9.91 s |        3.17 GB |                    1 FPS |
+| Konva.js               |         15.93 s |        4.46 GB |                    0 FPS |
+| Fabric.js              |         41.33 s |        8.17 GB |                    0 FPS |
 
-测试环境: 2K 屏笔记本 / Chrome 143.0，数据仅供参考，实际表现取决于硬件性能。
+Test environment: laptop with a 2K display / Chrome 143.0. Results are for reference only; actual performance depends on hardware.
 
-[完整性能对比](https://www.leaferjs.com/#performance) | [性能基准测试](https://benchmark.leaferjs.com/leafer/) | [LeaferJS WebGPU 提案：挑战千万级图形实时渲染与编辑！](https://www.leaferjs.com/ui/blog/2026-12-02.html)
+[Full performance comparison](https://www.leaferjs.com/#performance) | [Run the benchmark](https://benchmark.leaferjs.com/leafer/) | [LeaferJS WebGPU Proposal: Toward Real-Time Rendering and Editing of 10 Million Objects!](https://www.leaferjs.com/ui/blog/2026-12-02.html)
 
-## ⚡ 核心能力
+## ⚡ Core Features
 
-LeaferJS 通过核心引擎与丰富的插件生态，提供完整的图形绘制、交互与编辑能力，让复杂的图形开发变得简单，把更多时间留给产品与创意。
+With its core engine and rich plugin ecosystem, LeaferJS provides a complete set of graphics rendering, interaction, and editing capabilities. It simplifies complex graphics development, giving you more time to focus on your product and creative ideas.
 
-- **🌿 简单易用：** 类 DOM API、CSS 风格的属性设计、完善的 TypeScript 类型支持，像 Web 开发一样自然。
-- **🚀 高性能渲染：** 局部布局、局部渲染、分层渲染、低内存设计，支持百万级图形交互与编辑。
-- **🖼️ 无限画布：** 视口平移与缩放、视图聚焦、滚动条、固定大小与线宽、连线，快速构建无限画布与节点工作流。
-- **🛠️ 图形编辑：** 多选、框选、移动、缩放、旋转、倾斜、编组、锁定、层级管理、文字编辑及自定义编辑工具。
-- **🎨 图形绘制：** 矢量图形、SVG 路径、自由绘画、多重填充与描边、渐变、内外阴影、滤镜、遮罩、裁剪及擦除。
-- **🧠 统一交互系统：** 事件捕获、冒泡与穿透、像素级命中检测、拖拽、光标、平移、缩放及旋转手势。
-- **📐 现代 UI 布局：** 类 Flex 自动布局、边缘布局、锚点布局、容器嵌套及文本排版。
-- **🎬 动画与状态：** CSS 风格的交互状态、过渡动画、关键帧动画、路径动画、精灵动画及自定义状态。
-- **📄 数据与格式转换：** 结构化 JSON 数据、JSON 与 SVG 导入导出、多倍高清图片导出。
-- **🌍 跨平台运行：** 统一核心 API，支持 Web、Web Worker、Node.js、微信小程序。
-- **🧩 灵活扩展：** 模块化架构、可插拔的底层渲染设计、自定义元素、插件及编辑工具，丰富的官方与社区插件。
+- **🌿 Easy to use:** DOM-like APIs, CSS-style properties, and comprehensive TypeScript support make graphics development feel as natural as web development.
+- **🚀 High-performance rendering:** Incremental layout and rendering, layered rendering, and a low-memory architecture support million-object interaction and editing.
+- **🖼️ Infinite canvas:** Viewport panning and zooming, view focusing, scrollbars, fixed-size objects and stroke widths, and connectors for building infinite canvases and node-based workflows.
+- **🛠️ Graphics editing:** Multi-selection, marquee selection, moving, scaling, rotating, skewing, grouping, locking, layer management, text editing, and custom editing tools.
+- **🎨 Graphics drawing:** Vector shapes, SVG paths, freehand drawing, multiple fills and strokes, gradients, inner and outer shadows, filters, masking, clipping, and erasing.
+- **🧠 Unified interaction system:** Event capturing, bubbling and pass-through, pixel-perfect hit testing, drag and drop, cursors, and pan, zoom, and rotation gestures.
+- **📐 Modern UI layout:** Flexbox-like automatic layout, edge-based layout, anchor-based layout, nested containers, and text layout.
+- **🎬 Animation and states:** CSS-style interaction states, transitions, keyframe animations, path animations, sprite animations, and custom states.
+- **📄 Data and format conversion:** Structured JSON data, JSON and SVG import/export, and high-resolution image export at multiple pixel ratios.
+- **🌍 Cross-platform:** A unified core API for the Web, Web Workers, Node.js, and WeChat Mini Programs.
+- **🧩 Flexible extensibility:** Modular architecture, pluggable rendering backends, custom elements, plugins, editing tools, and a rich ecosystem of official and community plugins.
 
-[完整功能列表](https://www.leaferjs.com/#different) | [在线体验示例](https://www.leaferjs.com/examples/)
+[Full feature list](https://www.leaferjs.com/#different) | [Try the live examples](https://www.leaferjs.com/examples/)
 
-## 🤖 借助 AI，人人皆可创造
+## 🤖 With AI, Anyone Can Create
 
-LeaferJS 简洁易用的 API、结构化的图形数据与完善的图形编辑能力，让 AI 能够轻松创建、理解和编辑图形应用。
+LeaferJS combines an intuitive API, structured graphics data, and comprehensive editing capabilities, making it easy for AI to create, understand, and edit graphics applications.
 
-- **🚀 高性能画布：** 高效承载 AI 生成的大量图形内容。
-- **🧩 结构化图形：** 让 AI 像操作 DOM 一样创建和编辑图形。
-- **🛠️ 专业编辑能力：** 让 AI 生成的内容能够继续交互、编辑与精修。
-- **✨ AI 开发支持：** 提供 Skills、MCP 及 AI 文档问答，帮助 AI 更准确地理解和使用 LeaferJS。
+- **🚀 High-performance canvas:** Efficiently handles large amounts of AI-generated graphical content.
+- **🧩 Structured graphics:** Enables AI to create and edit graphics just as it would manipulate the DOM.
+- **🛠️ Professional editing:** AI-generated content remains interactive, editable, and ready for further refinement.
+- **✨ AI development support:** Skills, MCP, and AI-powered documentation Q&A help AI understand and use LeaferJS more accurately.
 
-无论你是专业开发者，还是不懂编程的创作者，都可以借助 AI 与 LeaferJS，将自己的创意变成真正可用的产品。
+Whether you're a professional developer or a creator with no coding experience, AI and LeaferJS can help you turn your ideas into real, usable products.
 
-[AI 开发指南](https://www.leaferjs.com/ai/) | [Skills](https://github.com/leaferjs/leafer-ai) | [MCP](https://context7.com/leaferjs/ai-docs?tab=skills) | [Ask AI](https://context7.com/leaferjs/ai-docs?tab=chat)
+[AI development guide](https://www.leaferjs.com/ai/) | [Skills](https://github.com/leaferjs/leafer-ai) | [MCP](https://context7.com/leaferjs/ai-docs?tab=skills) | [Ask AI](https://context7.com/leaferjs/ai-docs?tab=chat)
 
-## 🌈 产品案例
+## 🌈 Showcase
 
-下面是 [Leafer 森林](https://www.leafer.pro) 中社区创作者分享的部分作品，其中不少是借助 AI 开发出来的：
+Here are some projects shared by creators in [Leafer Forest](https://www.leafer.pro), many of which were built with the help of AI:
 
 <p align="center">
   <a href="https://www.leafer.pro" target="_blank">
-    <img src="https://www.leaferjs.com/ui/image/blog/20261204/3.jpg?d=122216" alt="Leafer 森林 · 社区作品" />
+    <img src="https://www.leaferjs.com/ui/image/blog/20261204/3.jpg?d=122216" alt="Leafer Forest community projects" />
   </a>
 
   <a href="https://www.leafer.pro" target="_blank">
-    <img src="https://www.leaferjs.com/ui/image/blog/20261204/4.jpg?d=1222" alt="Leafer 森林 · 社区作品" />
+    <img src="https://www.leaferjs.com/ui/image/blog/20261204/4.jpg?d=1222" alt="Leafer Forest community projects" />
   </a>
 </p>
 
-Leafer 不仅能用来实现一些有趣的创意，也能支撑更复杂、更专业的 [软件产品](https://www.leaferjs.com/#excellent-product)：
+Leafer is not just for bringing fun creative ideas to life. It also powers more complex, professional [software products](https://www.leaferjs.com/#excellent-product):
 
 <p align="center">
   <a href="https://www.leaferjs.com/#excellent-product" target="_blank">
-    <img src="https://www.leaferjs.com/ui/image/blog/20261204/2.jpg?d=1222" alt="LeaferJS · 专业软件产品案例" />
+    <img src="https://www.leaferjs.com/ui/image/blog/20261204/2.jpg?d=1222" alt="Professional software built with LeaferJS" />
   </a>
 </p>
 
-我们希望让每一个基于 LeaferJS 创造的作品都有机会被更多人看见，欢迎提交你的作品，一起丰富这片开源森林。
+We want every project built with LeaferJS to have a chance to be seen by more people. Share your work and help our open-source forest grow.
 
-[探索 Leafer 森林](https://www.leafer.pro) | [提交作品](https://www.leafer.pro/author/apply/)
+[Explore Leafer Forest](https://www.leafer.pro) | [Submit your project](https://www.leafer.pro/author/apply/)
 
-## 📦 项目架构
+## 📦 Project Architecture
 
-LeaferJS 采用多场景、跨平台、模块化的架构设计，将核心引擎、UI 表现、场景能力与平台实现相互解耦，支持按需组合与灵活扩展。
+LeaferJS uses a modular, cross-platform architecture designed for multiple use cases. It decouples the core engine, UI layer, application-specific capabilities, and platform implementations, allowing flexible composition and extension as needed.
 
-### 多场景架构
+### Application-Specific Packages
 
-基于统一的核心引擎，针对不同应用场景提供不同的能力组合，让开发者能够轻松构建各类图形应用，也可以通过插件组合构建自己的场景。
+Built on a unified core engine, LeaferJS offers different combinations of capabilities for different use cases. Developers can easily build a wide range of graphics applications or assemble their own solutions using plugins.
 
-| 场景包                                                         | 功能定位           | 典型应用场景                        |
-| :------------------------------------------------------------- | :----------------- | :---------------------------------- |
-| **[leafer-draw](https://github.com/leaferjs/leafer-draw)**     | 轻量级图形绘制     | 海报、插图、图表、动画播放          |
-| **[leafer-ui](https://github.com/leaferjs/leafer-ui)**         | 图形绘制与交互     | 互动应用、工业可视化、可视化 UI     |
-| **[leafer-editor](https://github.com/leaferjs/leafer-editor)** | 专业图形交互与编辑 | AI 无限画布、设计工具、白板、流程图 |
-| **[leafer-game](https://github.com/leaferjs/leafer-game)**     | 游戏与动画交互     | 小游戏、互动娱乐、创意动画          |
+| Package                                                        | Focus                                         | Typical Use Cases                                              |
+| :------------------------------------------------------------- | :-------------------------------------------- | :------------------------------------------------------------- |
+| **[leafer-draw](https://github.com/leaferjs/leafer-draw)**     | Lightweight graphics rendering                | Posters, illustrations, charts, animation playback             |
+| **[leafer-ui](https://github.com/leaferjs/leafer-ui)**         | Graphics rendering and interaction            | Interactive applications, industrial visualization, visual UIs |
+| **[leafer-editor](https://github.com/leaferjs/leafer-editor)** | Professional graphics interaction and editing | AI infinite canvases, design tools, whiteboards, flowcharts    |
+| **[leafer-game](https://github.com/leaferjs/leafer-game)**     | Game and animation interaction                | Casual games, interactive entertainment, creative animations   |
 
-### 多仓库架构
+### Multi-Repository Architecture
 
-LeaferJS 采用多仓库协同开发模式，各模块职责清晰，便于独立研发、测试、维护与扩展。
+LeaferJS is developed across multiple repositories, each with clearly defined responsibilities for independent development, testing, maintenance, and extension.
 
-| 仓库名称                                               | 功能描述                                       |
-| :----------------------------------------------------- | :--------------------------------------------- |
-| **[LeaferJS](https://github.com/leaferjs/LeaferJS)**   | 主集成仓库，支持本地开发、运行示例与自定义打包 |
-| **[leafer](https://github.com/leaferjs/leafer)**       | 引擎核心仓库，提供底层图形引擎能力             |
-| **[leafer-ui](https://github.com/leaferjs/leafer-ui)** | UI 表现层仓库，提供图形绘制与交互能力          |
-| **[leafer-in](https://github.com/leaferjs/leafer-in)** | 官方插件仓库，提供丰富的扩展能力               |
-| **[leafer-x](https://github.com/leaferjs/leafer-x)**   | 社区插件提交与展示仓库                         |
-| **[test](https://github.com/leaferjs/test)**           | 自动化测试仓库                                 |
-| **[code](https://github.com/leaferjs/code)**           | 示例代码仓库                                   |
-| **[docs](https://github.com/leaferjs/docs)**           | 在线文档仓库                                   |
-| **[leafer-ai](https://github.com/leaferjs/leafer-ai)** | AI Skills 仓库                                 |
+| Repository                                             | Description                                                                            |
+| :----------------------------------------------------- | :------------------------------------------------------------------------------------- |
+| **[LeaferJS](https://github.com/leaferjs/LeaferJS)**   | Main integration repository for local development, running examples, and custom builds |
+| **[leafer](https://github.com/leaferjs/leafer)**       | Core engine providing low-level graphics capabilities                                  |
+| **[leafer-ui](https://github.com/leaferjs/leafer-ui)** | UI layer providing graphics rendering and interaction                                  |
+| **[leafer-in](https://github.com/leaferjs/leafer-in)** | Official plugins for extended capabilities                                             |
+| **[leafer-x](https://github.com/leaferjs/leafer-x)**   | Community plugin submissions and showcase                                              |
+| **[test](https://github.com/leaferjs/test)**           | Automated tests                                                                        |
+| **[code](https://github.com/leaferjs/code)**           | Example code                                                                           |
+| **[docs](https://github.com/leaferjs/docs)**           | Online documentation                                                                   |
+| **[leafer-ai](https://github.com/leaferjs/leafer-ai)** | AI Skills                                                                              |
 
-[了解 LeaferJS 的技术架构](https://www.leaferjs.com/ui/blog/2026-12-10.html)
+[Explore the LeaferJS architecture](https://www.leaferjs.com/ui/blog/2026-12-10.html)
 
-## 🌟 始于热爱，持续生长
+## 🌟 Born from Passion, Still Growing
 
-**一个没有向困境低头的人，用热爱创造了 LeaferJS。**
+**LeaferJS was built with passion by someone who refused to give up in the face of adversity.**
 
-LeaferJS [始于 2021 年](https://www.leaferjs.com/ui/blog/2023-06-28.html)，是一款历经五年多持续研发与打磨的原创开源图形引擎。我们致力于推动图形系统底座的标准化，让开发者专注于产品与创意，而非底层实现。
+[Started in 2021](https://www.leaferjs.com/ui/blog/2023-06-28.html), LeaferJS is an original open-source graphics engine shaped by more than five years of continuous development and refinement. We are committed to standardizing the foundations of graphics systems so developers can focus on their products and ideas rather than low-level implementation details.
 
-**一路走来的故事：**
+**Stories from the journey:**
 
-- [【线下分享】一个人创业五年，从开源到服务大厂](https://www.leaferjs.com/ui/blog/2026-12-15.html)
-- [5 年开源，创造 2000 万价值，我却负债 80 万](https://www.leaferjs.com/ui/blog/2026-03-26.html)
-- [【像素生长】一个人，五年坚持，从开源到盈利](https://www.leaferjs.com/ui/blog/2025-10-31.html)
-- [♫ 绝境中盛开，一位独立开发者的故事](https://www.leaferjs.com/ui/blog/2024-04-08.html)
+- [Conference Talk: Five Years as a Solo Founder, from Open Source to Serving Major Enterprises](https://www.leaferjs.com/ui/blog/2026-12-15.html)
+- [Five Years of Open Source: Creating ¥20 Million in Value While Falling ¥800,000 into Debt](https://www.leaferjs.com/ui/blog/2026-03-26.html)
+- [PxGrow: One Person, Five Years of Persistence, from Open Source to Profitability](https://www.leaferjs.com/ui/blog/2025-10-31.html)
+- [♫ Blooming Against All Odds: The Story of an Independent Developer](https://www.leaferjs.com/ui/blog/2024-04-08.html)
 
-每一份认可、反馈与参与，都是 LeaferJS 持续生长的力量。
+Every bit of support, feedback, and participation helps LeaferJS keep growing.
 
-- 🌟 **Star 仓库：** 你的认可对我们至关重要。
-- 🐞 **提交反馈：** 每一个 Issue 都是我们进步的机会。
-- 🤝 **[加入社区](https://www.leaferjs.com/#contact)：** 与社区开发者共同探索 Web 图形技术。
+- 🌟 **Star the repository:** Your support means a great deal to us.
+- 🐞 **Share feedback:** Every issue is an opportunity to improve.
+- 🤝 **[Join the community](https://www.leaferjs.com/#contact):** Explore web graphics technology alongside fellow developers.
 
-**如果你喜欢 LeaferJS，请为我们点亮一颗 Star！**
+**If you like LeaferJS, give us a star on GitHub!**
 
 <div>
 <a target="_blank" href="https://github.com/leaferjs/leafer-ui" aria-label="github"  rel="noopener">
@@ -254,54 +254,54 @@ LeaferJS [始于 2021 年](https://www.leaferjs.com/ui/blog/2023-06-28.html)，�
 </a>
 </div>
 
-## 💼 企业级支持
+## 💼 Enterprise Support
 
-我们希望让每一位开发者都能自由地使用优秀的图形技术，同时帮助有更高需求的企业快速构建专业级图形产品。
+We want every developer to have free access to excellent graphics technology, while helping businesses with more demanding requirements build professional graphics products faster.
 
-- **LeaferJS 永久开源（MIT）：** 核心引擎与开源插件始终保持免费开源、可商用，不限制个人或企业的使用规模，可独立用于构建完整的图形应用，让开发者拥有安全、可控、可持续的技术选择。
-- **[PxGrow SDK](https://www.pxgrow.com/) 提供可选商业扩展：** 专注于解决企业级图形应用中的复杂业务难题，包括专业图形编辑套件与特殊场景下的高性能解决方案，帮助企业降低研发成本与技术风险，加速产品研发。
+- **LeaferJS will always be open source (MIT):** The core engine and open-source plugins will remain free, open source, and available for commercial use, with no restrictions on the scale of individual or enterprise use. They can be used independently to build complete graphics applications, giving developers a secure, controllable, and sustainable technology choice.
+- **[PxGrow SDK](https://www.pxgrow.com/) offers optional commercial extensions:** Designed to solve complex challenges in enterprise graphics applications, including professional graphics editing toolkits and high-performance solutions for specialized use cases. PxGrow helps businesses reduce development costs and technical risks while accelerating product development.
 
-**LeaferJS 的使用不依赖任何商业插件，开发者可以根据实际业务需求自由选择。**
+**LeaferJS does not depend on any commercial plugins. Developers are free to choose extensions based on their actual needs.**
 
-每一份对 PxGrow 的支持，都在推动 LeaferJS 开源生态的持续发展，让更多人受益于优秀的图形技术。
+Every bit of support for PxGrow helps sustain the growth of the LeaferJS open-source ecosystem, bringing excellent graphics technology to more people.
 
-## 📬 联系我们
+## 📬 Get in Touch
 
-欢迎与我们交流技术、分享创意，一起探索图形技术的更多可能。
+We welcome technical discussions, creative ideas, and opportunities to explore what's possible with graphics technology together.
 
-- **技术交流：** [加入社区](https://www.leaferjs.com/#contact)
-- **问题反馈：** [GitHub Issues](https://github.com/leaferjs/leafer-ui/issues)
-- **作品分享：** [Leafer 森林](https://www.leafer.pro)
-- **联系邮箱：** [leaferjs@163.com](mailto:leaferjs@163.com)
+- **Technical discussions:** [Join the community](https://www.leaferjs.com/#contact)
+- **Bug reports and feedback:** [GitHub Issues](https://github.com/leaferjs/leafer-ui/issues)
+- **Share your work:** [Leafer Forest](https://www.leafer.pro)
+- **Email:** [leaferjs@163.com](mailto:leaferjs@163.com)
 
-## 📝 最新博客
+## 📝 Latest Blog Posts
 
-- [LeaferJS 架构揭秘：一款专业图形引擎是如何设计出来的？](https://www.leaferjs.com/ui/blog/2026-12-10.html)
-- [LeaferJS 五年打磨，已成熟稳定，有 WorkBuddy 即可创作](https://www.leaferjs.com/ui/blog/2026-12-04.html)
-- [LeaferJS WebGPU 提案：挑战千万级图形实时渲染与编辑！](https://www.leaferjs.com/ui/blog/2026-12-02.html)
-- [更多博客](https://www.leaferjs.com/#blog)
+- [Inside LeaferJS: How a Professional Graphics Engine Is Designed](https://www.leaferjs.com/ui/blog/2026-12-10.html)
+- [LeaferJS: Five Years of Refinement, Mature and Stable — Start Creating with WorkBuddy](https://www.leaferjs.com/ui/blog/2026-12-04.html)
+- [LeaferJS WebGPU Proposal: Toward Real-Time Rendering and Editing of 10 Million Objects!](https://www.leaferjs.com/ui/blog/2026-12-02.html)
+- [More blog posts](https://www.leaferjs.com/#blog)
 
-## 🤝 参与贡献
+## 🤝 Contributing
 
-从你开始使用 LeaferJS 的那一刻起，你就已经是这片开源森林的一员。
+The moment you start using LeaferJS, you become part of this open-source forest.
 
-无论是分享作品、反馈问题，还是贡献代码，每一份参与都在让 LeaferJS 变得更好。期待我们一起建设这片开源森林，让它不断生长。
+Whether you share a project, report an issue, or contribute code, every contribution makes LeaferJS better. We look forward to growing this open-source forest together.
 
-- [提交你的作品](https://www.leafer.pro/author/apply/)
-- [代码提交规范](https://github.com/leaferjs/leafer-ui/blob/main/contributor/COMMIT_CONVENTION.md)
-- [社区行为准则](https://github.com/leaferjs/leafer-ui/blob/main/contributor/CODE_OF_CONDUCT.md)
+- [Submit your project](https://www.leafer.pro/author/apply/)
+- [Commit conventions](https://github.com/leaferjs/leafer-ui/blob/main/contributor/COMMIT_CONVENTION.md)
+- [Code of conduct](https://github.com/leaferjs/leafer-ui/blob/main/contributor/CODE_OF_CONDUCT.md)
 
-## ❤️ 致谢
+## ❤️ Acknowledgments
 
-感谢每一位参与 LeaferJS 开源生态建设的朋友，是你们让这片开源森林不断生长。
+Thank you to everyone who has helped build the LeaferJS open-source ecosystem. You are the reason this forest keeps growing.
 
-- [每一位参与开源森林的创作者](https://www.leafer.pro/#creator)
-- [每一位支持过我们的赞助者](https://www.leaferjs.com/#footer-sponsor)
-- [每一位贡献代码的社区成员](https://github.com/leaferjs/leafer-ui/graphs/contributors)
-- [早期参与生态的社区成员](https://www.leaferjs.com/ui/contribute/)
+- [Every creator in Leafer Forest](https://www.leafer.pro/#creator)
+- [Every sponsor who has supported us](https://www.leaferjs.com/#footer-sponsor)
+- [Every community member who has contributed code](https://github.com/leaferjs/leafer-ui/graphs/contributors)
+- [Early contributors to the ecosystem](https://www.leaferjs.com/ui/contribute/)
 
 ## 📄 License
 
-MIT 开源许可协议，可以免费使用，且能用于商业场景。
+Released under the MIT License. Free to use, including for commercial purposes.
 
 Copyright © 2023-present Chao (Leafer) Wan
