@@ -69,7 +69,7 @@ Easily build creative infinite canvas products like Lovart, LibTV, and TapNow.
 
 <p align="center">
   <a href="https://www.bilibili.com/video/BV1E56vBwEiB" target="_blank">
-    <img src="https://www.leaferjs.com/svg/leaferjs.svg?d=1212" alt="LeaferJS roadmap" />
+    <img src="https://www.leaferjs.com/svg/leaferjs-en.svg?d=1212" alt="LeaferJS roadmap" />
   </a>
 </p>
 
