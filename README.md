@@ -19,6 +19,10 @@ English | [中文](./README-CN.md)
 [![GitHub Release](https://img.shields.io/github/v/release/leaferjs/leafer-ui)](https://github.com/leaferjs/leafer-ui/releases)
 [![GitHub License](https://img.shields.io/github/license/leaferjs/leafer-ui)](https://github.com/leaferjs/leafer-ui/blob/main/LICENSE)
 
+[![Twitter Follow](https://img.shields.io/twitter/follow/LeaferJS?label=LeaferJS&style=social)](https://x.com/LeaferJS)
+[![YouTube Channel](https://img.shields.io/badge/YouTube--white?logo=youtube&style=social)](https://www.youtube.com/@leaferjs)
+[![Discord Community](https://img.shields.io/badge/Join_Discord--white?logo=discord&style=social)](https://discord.com/channels/1125797853831381012/1125797853831381015)
+
 </div>
 
 <div align="center">
