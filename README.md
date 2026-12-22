@@ -231,6 +231,7 @@ LeaferJS [始于 2021 年](https://www.leaferjs.com/ui/blog/2023-06-28.html)，�
 
 - [【线下分享】一个人创业五年，从开源到服务大厂](https://www.leaferjs.com/ui/blog/2026-12-15.html)
 - [5 年开源，创造 2000 万价值，我却负债 80 万](https://www.leaferjs.com/ui/blog/2026-03-26.html)
+- [【像素生长】一个人，五年坚持，从开源到盈利](https://www.leaferjs.com/ui/blog/2025-10-31.html)
 - [♫ 绝境中盛开，一位独立开发者的故事](https://www.leaferjs.com/ui/blog/2024-04-08.html)
 
 每一份认可、反馈与参与，都是 LeaferJS 持续生长的力量。
@@ -269,11 +270,11 @@ LeaferJS [始于 2021 年](https://www.leaferjs.com/ui/blog/2023-06-28.html)，�
 
 ## 📝 最新博客
 
-- [【线下分享】一个人创业五年，从开源到服务大厂](https://www.leaferjs.com/ui/blog/2026-12-15.html)
-
 - [LeaferJS 架构揭秘：一款专业图形引擎是如何设计出来的？](https://www.leaferjs.com/ui/blog/2026-12-10.html)
 
 - [LeaferJS 五年打磨，已成熟稳定，有 WorkBuddy 即可创作](https://www.leaferjs.com/ui/blog/2026-12-04.html)
+
+- [LeaferJS WebGPU 提案：挑战千万级图形实时渲染与编辑！](https://www.leaferjs.com/ui/blog/2026-12-02.html)
 
 - [更多博客](https://www.leaferjs.com/#blog)
 
