@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://www.leaferjs.com" target="_blank">
-    <img src="https://www.leaferjs.com/svg/logo/mascot-logo.svg" width=600 alt="LeaferJS" />
+    <img src="https://www.leaferjs.com/svg/logo/mascot-logo.svg?d=1222" width=600 alt="LeaferJS" />
   </a>
 </p>
 
@@ -39,7 +39,6 @@
 
 </div>
 
-<br/>
 <br/>
 
 # LeaferJS
