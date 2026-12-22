@@ -29,7 +29,7 @@
 
 <div align="center">
 
-<b>免费开源可商用 · 5 年+ 持续研发 · 数十万开发者使用 · 百万级图形交互</b>
+<b>免费开源可商用 · 5 年以上持续研发 · 数十万开发者使用 · 百万级图形交互</b>
 
 </div>
 
@@ -37,14 +37,16 @@
 
 # LeaferJS
 
-LeaferJS（简称 Leafer）是一款免费开源、高性能、好用的 Canvas 引擎，可瞬间创建百万级图形，轻松构建可交互、可编辑的图形应用。适用于 AI 无限画布、AI 设计工具、AI 视频创作（短剧、漫剧）、图形编辑、小游戏、互动应用、工业可视化等场景。
+**好用的 Canvas 引擎 - 轻松构建可交互、可编辑的图形应用，AI 时代的无限画布引擎**
 
-👉 在浏览器里 “跑得动 100 万个图形” 的 Canvas 引擎  
-👉 可以做 “Figma 级编辑器” 的 Canvas 内核
+LeaferJS（简称 Leafer）是一款免费开源、高性能、好用的 Canvas 引擎，可瞬间创建百万级图形，轻松构建可交互、可编辑的图形应用。适用于 AI 无限画布、AI 设计工具、AI 视频创作（短剧、漫剧）、图形编辑、小游戏、互动应用、工业可视化等场景。
 
 [借助 AI Skills，人人皆可创造](https://www.leaferjs.com/ai/)
 
-## 🎬 视频介绍
+## 📽️ 百万级图形交互与编辑
+
+👉 在浏览器里 “跑得动 100 万个图形” 的 Canvas 引擎  
+👉 可以做 “Figma 级编辑器” 的 Canvas 内核
 
 <p align="center">
   <a href="https://www.bilibili.com/video/BV1E56vBwEiB" target="_blank">
@@ -52,7 +54,7 @@ LeaferJS（简称 Leafer）是一款免费开源、高性能、好用的 Canvas 
   </a>
 </p>
 <p align="center">
-<b>极致性能 · 极低内存 · 类 DOM API · 图形编辑 · 跨平台 · 零依赖 · 轻量 (70KB min+gzip)</b>
+<b>极致性能 · 极低内存 · 类 DOM API · 图形编辑 · 跨平台 · 零依赖 · 轻量核心 (70KB min+gzip)</b>
 </p>
 
 ## 🪄 AI 时代的无限画布引擎
@@ -65,15 +67,15 @@ LeaferJS（简称 Leafer）是一款免费开源、高性能、好用的 Canvas 
   </a>
 </p>
 
-Leafer 致力于打造前沿的 2D 和未来的 3D 引擎技术，希望创造一套简洁、开放、现代化的 UI 绘图标准，让开发者能够快速地构建 AI 时代的网页、应用、设计、画布、游戏和动画等可视化工具。
-
-推动下一代更具个性化的 Figma、Miro、Notion、Unity、Adobe、Canva、Webflow 等创新产品诞生，激发更多创意技术与应用，让每个人都能借助 AI，创造出符合自身需求的工具。
+Leafer 致力于打造前沿的 2D 和未来的 3D 引擎技术，希望创造一套简洁、开放、现代化的 UI 绘图标准，让开发者能够快速地构建 AI 时代的网页、应用、设计、画布、游戏和动画等可视化工具。我们希望激发更多创新技术与应用的诞生，让每个人都能借助 AI，创造出符合自身需求的专业软件。
 
 ## 🛠️ 快速上手
 
 ```sh
 npm install leafer-ui
+```
 
+```sh
 # 需使用插件时，推荐同时安装跨平台核心包，防止出现更新版本不同步问题
 npm install leafer-ui @leafer-ui/core @leafer-ui/draw
 ```
@@ -99,31 +101,17 @@ leafer.add(rect)
 
 [在线运行示例](https://www.leaferjs.com/examples/#official%2Fstart%2Fcreate.ts) | [图形编辑示例](https://www.leaferjs.com/examples/#official%2Fplugin%2Feditor%2Fframe%2Ftransparent.ts)
 
-## 🌈 产品案例
-
-Leafer 不仅能用来实现一些有趣的创意，也能支撑更复杂、更专业的 [软件产品](https://www.leaferjs.com/#excellent-product)，下面是 [Leafer 森林](https://www.leafer.pro) 中社区创作者分享的部分作品，其中不少是借助 AI 开发出来的：
-
-<p align="center">
-  <a href="https://www.leafer.pro" target="_blank">
-    <img src="https://www.leaferjs.com/ui/image/blog/20261204/3.jpg" alt="Leafer 森林 · 社区作品" />
-  </a>
-</p>
-
-我们希望让每一个基于 LeaferJS 创造的作品都有机会被更多人看见，欢迎提交你的作品，一起丰富这片开源森林。
-
-[探索 Leafer 森林](https://www.leafer.pro) | [提交作品](https://www.leafer.pro/author/apply/)
-
 ## 🎨 应用场景
 
 LeaferJS 提供高性能、易扩展的图形交互与编辑能力，适用于多种应用场景：
 
-- 🤖 **AI 场景：** AI 视频创作画布(短剧、漫剧)、AI 无限画布、AI 设计工具、生成式 UI 交互。
+- 🤖 **AI 场景：** AI 视频创作画布（短剧、漫剧）、AI 无限画布、AI 设计工具、生成式 UI 交互。
 - 🛠️ **生产力工具：** 图形编辑器、在线设计平台（Figma/Canva 类）、电子白板、低代码引擎。
 - 📊 **工业可视化：** 万级节点电力组态、流程图、资产监控、大规模拓扑图。
 - 🎬 **数字内容生成：** 批量生成图片/海报、短视频帧渲染（Node.js 端）、互动 H5。
 - 🎮 **互动应用：** 轻量小游戏、品牌互动应用、高频交互数据大屏。
 
-## 🔥 性能表现
+## 🔥 性能表现（图形交互与编辑）
 
 LeaferJS 将 Web 百万级图形交互与编辑的性能上限提升了约一个数量级。
 
@@ -146,13 +134,13 @@ LeaferJS 将 Web 百万级图形交互与编辑的性能上限提升了约一个
 | Konva.js        |    15.93 s |     4.46 GB |            0 FPS |
 | Fabric.js       |    41.33 s |     8.17 GB |            0 FPS |
 
-测试环境: 2K屏笔记本 / Chrome V143.0，数据仅供参考，实际表现取决于硬件性能。
+测试环境: 2K 屏笔记本 / Chrome 143.0，数据仅供参考，实际表现取决于硬件性能。
 
 [完整性能对比](https://www.leaferjs.com/#performance) | [性能基准测试](https://benchmark.leaferjs.com/leafer/) | [LeaferJS WebGPU 提案：挑战千万级图形实时渲染与编辑！](https://www.leaferjs.com/ui/blog/2026-12-02.html)
 
 ## ⚡ 核心能力
 
-让复杂的图形开发变得简单，把更多时间留给产品与创意。
+LeaferJS 通过核心引擎与丰富的插件生态，提供完整的图形绘制、交互与编辑能力，让复杂的图形开发变得简单，把更多时间留给产品与创意。
 
 - **🌿 简单易用：** 类 DOM API、CSS 风格的属性设计、完善的 TypeScript 类型支持，像 Web 开发一样自然。
 - **🚀 高性能渲染：** 局部布局、局部渲染、分层渲染、低内存设计，支持百万级图形交互与编辑。
@@ -162,7 +150,7 @@ LeaferJS 将 Web 百万级图形交互与编辑的性能上限提升了约一个
 - **🧠 统一交互系统：** 事件捕获、冒泡与穿透、像素级命中检测、拖拽、光标、平移、缩放及旋转手势。
 - **📐 现代 UI 布局：** 类 Flex 自动布局、边缘布局、锚点布局、容器嵌套及文本排版。
 - **🎬 动画与状态：** CSS 风格的交互状态、过渡动画、关键帧动画、路径动画、精灵动画及自定义状态。
-- **📄 数据与导入导出：** 结构化 JSON 数据、JSON 与 SVG 导入导出、多倍高清图片导出。
+- **📄 数据与格式转换：** 结构化 JSON 数据、JSON 与 SVG 导入导出、多倍高清图片导出。
 - **🌍 跨平台运行：** 统一核心 API，支持 Web、Web Worker、Node.js、微信小程序。
 - **🧩 灵活扩展：** 模块化架构、可插拔的底层渲染设计、自定义元素、插件及编辑工具，丰富的官方与社区插件。
 
@@ -180,6 +168,22 @@ LeaferJS 简洁易用的 API、结构化的图形数据与完善的图形编辑�
 无论你是专业开发者，还是不懂编程的创作者，都可以借助 AI 与 LeaferJS，将自己的创意变成真正可用的产品。
 
 [AI 开发指南](https://www.leaferjs.com/ai/) | [Skills](https://github.com/leaferjs/leafer-ai) | [MCP](https://context7.com/leaferjs/ai-docs?tab=skills) | [Ask AI](https://context7.com/leaferjs/ai-docs?tab=chat)
+
+## 🌈 产品案例
+
+Leafer 不仅能用来实现一些有趣的创意，也能支撑更复杂、更专业的 [软件产品](https://www.leaferjs.com/#excellent-product)。
+
+下面是 [Leafer 森林](https://www.leafer.pro) 中社区创作者分享的部分作品，其中不少是借助 AI 开发出来的：
+
+<p align="center">
+  <a href="https://www.leafer.pro" target="_blank">
+    <img src="https://www.leaferjs.com/ui/image/blog/20261204/3.jpg" alt="Leafer 森林 · 社区作品" />
+  </a>
+</p>
+
+我们希望让每一个基于 LeaferJS 创造的作品都有机会被更多人看见，欢迎提交你的作品，一起丰富这片开源森林。
+
+[探索 Leafer 森林](https://www.leafer.pro) | [提交作品](https://www.leafer.pro/author/apply/)
 
 ## 📦 项目架构
 
@@ -214,9 +218,11 @@ LeaferJS 采用多仓库协同开发模式，各模块职责清晰，便于独�
 
 [了解 LeaferJS 的技术架构](https://www.leaferjs.com/ui/blog/2026-12-10.html)
 
-## 🌟 五年打磨，初心不变
+## 🌟 始于热爱，持续生长
 
-LeaferJS [始于 2021 年](https://www.leaferjs.com/ui/blog/2023-06-28.html)，是一款历经五年持续研发与打磨的原创开源图形引擎。我们致力于把“图形系统底座”这件事标准化，让开发者专注产品创意，而非底层实现。
+LeaferJS [始于 2021 年](https://www.leaferjs.com/ui/blog/2023-06-28.html)，是一款历经五年多持续研发与打磨的原创开源图形引擎。我们致力于推动图形系统底座的标准化，让开发者专注于产品与创意，而非底层实现。
+
+每一份认可、反馈与参与，都是 LeaferJS 持续生长的力量。
 
 - 🌟 **Star 仓库：** 你的认可对我们至关重要。
 - 🐞 **提交反馈：** 每一个 Issue 都是我们进步的机会。
@@ -258,19 +264,19 @@ LeaferJS [始于 2021 年](https://www.leaferjs.com/ui/blog/2023-06-28.html)，�
 
 - [LeaferJS 五年打磨，已成熟稳定，有 WorkBuddy 即可创作](https://www.leaferjs.com/ui/blog/2026-12-04.html)
 
-- [更多博客...](https://www.leaferjs.com/#blog)
+- [更多博客](https://www.leaferjs.com/#blog)
 
 ## 🤝 参与贡献
 
-当你使用 LeaferJS 时, 你就已成为了 这个充满活力的大家庭 的一员。
+从你开始使用 LeaferJS 的那一刻起，你就已经是这片开源森林的一员。
 
 无论是分享作品、反馈问题，还是贡献代码，每一份参与都在让 LeaferJS 变得更好。期待我们一起建设这片开源森林，让它不断生长。
 
-- [社区行为准则](https://github.com/leaferjs/leafer-ui/blob/main/contributor/CODE_OF_CONDUCT.md)
+- [提交你的作品](https://www.leafer.pro/author/apply/)
 
 - [代码提交规范](https://github.com/leaferjs/leafer-ui/blob/main/contributor/COMMIT_CONVENTION.md)
 
-- [提问的智慧](https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way/blob/main/README-zh_CN.md#%E6%8F%90%E9%97%AE%E7%9A%84%E6%99%BA%E6%85%A7)
+- [社区行为准则](https://github.com/leaferjs/leafer-ui/blob/main/contributor/CODE_OF_CONDUCT.md)
 
 ## ❤️ 致谢贡献者
 
@@ -280,9 +286,9 @@ LeaferJS [始于 2021 年](https://www.leaferjs.com/ui/blog/2023-06-28.html)，�
 
 - [早期参与生态的社区成员](https://www.leaferjs.com/ui/contribute/)
 
-## ☕ 致谢赞助商
+## ☕ 致谢赞助者
 
-- [每一位参与赞助过我们的用户](https://www.leaferjs.com/#footer-sponsor)
+- [每一位支持过我们的赞助者](https://www.leaferjs.com/#footer-sponsor)
 
 ## 📄 License
 
