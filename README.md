@@ -174,7 +174,7 @@ LeaferJS 简洁易用的 API、结构化的图形数据与完善的图形编辑�
 
 <p align="center">
   <a href="https://www.leafer.pro" target="_blank">
-    <img src="https://www.leaferjs.com/ui/image/blog/20261204/.jpg?d=1222" alt="Leafer 森林 · 社区作品" />
+    <img src="https://www.leaferjs.com/ui/image/blog/20261204/3.jpg?d=1222" alt="Leafer 森林 · 社区作品" />
   </a>
 
   <a href="https://www.leafer.pro" target="_blank">
