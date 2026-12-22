@@ -14,14 +14,6 @@
 
 <div align="center">
 
-<b style="font-size: 28px">好用的 Canvas 引擎</b>
-
-<span style="font-size: 16px">轻松构建可交互、可编辑的图形应用</span>
-
-</div>
-
-<div align="center">
-
 [![GitHub Stars](https://img.shields.io/github/stars/leaferjs/leafer-ui?style=flat-square&label=Stars&color=ffd700)](https://github.com/leaferjs/leafer-ui/stargazers)
 [![NPM Downloads](https://img.shields.io/npm/dm/@leafer-ui/draw?style=flat-square&color=32cd79)](https://www.npmjs.com/package/@leafer-ui/draw)
 [![GitHub Release](https://img.shields.io/github/v/release/leaferjs/leafer-ui)](https://github.com/leaferjs/leafer-ui/releases)
@@ -32,6 +24,12 @@
 <div align="center">
 
 [LeaferJS 官网](https://www.leaferjs.com) | [Leafer 森林](https://www.leafer.pro) | [文档](https://www.leaferjs.com/ui/guide/) | [示例](https://www.leaferjs.com/examples/) | [博客](https://www.leaferjs.com/#blog) | [Skills](https://github.com/leaferjs/leafer-ai) | [MCP](https://context7.com/leaferjs/ai-docs?tab=skills) | [Ask AI](https://context7.com/leaferjs/ai-docs?tab=chat)
+
+</div>
+
+<div align="center">
+
+<b>好用的 Canvas 引擎 - 轻松构建可交互、可编辑的图形应用</b>
 
 </div>
 
@@ -228,6 +226,12 @@ LeaferJS 采用多仓库协同开发模式，各模块职责清晰，便于独�
 ## 🌟 始于热爱，持续生长
 
 LeaferJS [始于 2021 年](https://www.leaferjs.com/ui/blog/2023-06-28.html)，是一款历经五年多持续研发与打磨的原创开源图形引擎。我们致力于推动图形系统底座的标准化，让开发者专注于产品与创意，而非底层实现。
+
+**一路走来的故事：**
+
+- [【线下分享】一个人创业五年，从开源到服务大厂](https://www.leaferjs.com/ui/blog/2026-12-15.html)
+- [5 年开源，创造 2000 万价值，我却负债 80 万](https://www.leaferjs.com/ui/blog/2026-03-26.html)
+- [♫ 绝境中盛开，一位独立开发者的故事](https://www.leaferjs.com/ui/blog/2024-04-08.html)
 
 每一份认可、反馈与参与，都是 LeaferJS 持续生长的力量。
 
