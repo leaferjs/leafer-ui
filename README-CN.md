@@ -19,6 +19,14 @@
 [![GitHub Release](https://img.shields.io/github/v/release/leaferjs/leafer-ui)](https://github.com/leaferjs/leafer-ui/releases)
 [![GitHub License](https://img.shields.io/github/license/leaferjs/leafer-ui)](https://github.com/leaferjs/leafer-ui/blob/main/LICENSE)
 
+[![公众号](https://img.shields.io/badge/公众号--white?logo=wechat&style=social)](https://www.leaferjs.com/image/qrcode/px-gz.jpg)
+[![掘金](https://img.shields.io/badge/掘金--white?logo=juejin&style=social)](https://juejin.cn/user/3855343934245437)
+[![知乎](https://img.shields.io/badge/知乎--white?logo=zhihu&style=social)](https://www.zhihu.com/people/leafer.js)
+[![Bilibili](https://img.shields.io/badge/Bilibili--white?logo=bilibili&style=social)](https://space.bilibili.com/1505449608)
+[![小红书](https://img.shields.io/badge/小红书--white?logo=xiaohongshu&style=social)](https://www.xiaohongshu.com/user/profile/6328f757000000002303de4b)
+[![视频号](https://img.shields.io/badge/视频号--white?logo=wechat&logoColor=FA9D3B&style=social)](https://www.leaferjs.com/image/qrcode/video.jpg)
+[![抖音](https://img.shields.io/badge/抖音--white?logo=tiktok&style=social)](https://www.douyin.com/user/MS4wLjABAAAAN70tOiy98sD-q3tcfeaElbPTHnbgw42g8U6JuNXzMQA)
+
 </div>
 
 <div align="center">
