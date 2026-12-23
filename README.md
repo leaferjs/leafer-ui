@@ -51,6 +51,8 @@ LeaferJS (Leafer for short) is a free, open-source, high-performance, easy-to-us
 
 [With AI Skills, anyone can create](https://www.leaferjs.com/ai/)
 
+[After five years of development and refinement, LeaferJS is now mature and stable.](https://www.leaferjs.com/ui/blog/2026-12-04.html) Our next focus is on growing adoption and expanding use cases. We welcome everyone to be part of this journey.
+
 ## 📽️ Million-Object Interaction and Editing (Video)
 
 👉 A Canvas engine that can handle **1 million graphical objects** in the browser  
