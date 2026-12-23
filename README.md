@@ -19,9 +19,11 @@ English | [中文](./README-CN.md)
 [![GitHub Release](https://img.shields.io/github/v/release/leaferjs/leafer-ui)](https://github.com/leaferjs/leafer-ui/releases)
 [![GitHub License](https://img.shields.io/github/license/leaferjs/leafer-ui)](https://github.com/leaferjs/leafer-ui/blob/main/LICENSE)
 
-[![Twitter Follow](https://img.shields.io/twitter/follow/LeaferJS?label=LeaferJS&style=social)](https://x.com/LeaferJS)
-[![YouTube Channel](https://img.shields.io/badge/Subscribe_@leaferjs--white?logo=youtube&style=social)](https://www.youtube.com/@leaferjs)
-[![Discord Community](https://img.shields.io/badge/Join_Discord--white?logo=discord&style=social)](https://discord.com/channels/1125797853831381012/1125797853831381015)
+[![X](https://img.shields.io/badge/LeaferJS--white?logo=x&style=social)](https://x.com/LeaferJS)
+[![YouTube](https://img.shields.io/badge/YouTube--white?logo=youtube&style=social)](https://www.youtube.com/@leaferjs)
+[![Discord](https://img.shields.io/badge/Discord--white?logo=discord&style=social)](https://discord.gg/Tb6kjH5Eng)
+[![Reddit](https://img.shields.io/badge/Reddit--white?logo=reddit&style=social)](https://www.reddit.com/user/leaferjs/)
+[![DEV Community](https://img.shields.io/badge/DEV--white?logo=devdotto&style=social)](https://dev.to/leaferjs)
 
 </div>
 
