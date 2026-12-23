@@ -108,7 +108,7 @@ const rect = new Rect({
 leafer.add(rect)
 ```
 
-[在线运行示例](https://www.leaferjs.com/examples/#official%2Fstart%2Fcreate.ts) | [图形编辑示例](https://www.leaferjs.com/examples/#official%2Fplugin%2Feditor%2Fframe%2Ftransparent.ts)
+[在线运行示例](https://www.leaferjs.com/examples/#official%2Fstart%2Fcreate.ts) | [图形编辑示例](https://www.leaferjs.com/examples/#official%2Fplugin%2Feditor%2Fframe%2Ftransparent.ts) | [开发文档](https://www.leaferjs.com/ui/guide/)
 
 ## 🎨 应用场景
 
