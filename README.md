@@ -73,7 +73,7 @@ Easily build creative infinite canvas products like Lovart, LibTV, and TapNow.
 
 <p align="center">
   <a href="https://www.bilibili.com/video/BV1E56vBwEiB" target="_blank">
-    <img src="https://www.leaferjs.com/svg/leaferjs-en.svg?d=1212" alt="LeaferJS roadmap" />
+    <img src="https://www.leaferjs.com/svg/leaferjs-en.svg?d=1223" alt="LeaferJS roadmap" />
   </a>
 </p>
 
@@ -242,13 +242,14 @@ LeaferJS is developed across multiple repositories, each with clearly defined re
 **Stories from the journey:**
 
 - [Conference Talk: Five Years as a Solo Founder, from Open Source to Serving Major Enterprises](https://www.leaferjs.com/ui/blog/2026-12-15.html)
+- [Conference Talk: How I Found Paying Customers as a Solo Founder](https://www.leaferjs.com/ui/blog/2026-11-24.html)
 - [Five Years of Open Source: Creating ¥20 Million in Value While Falling ¥800,000 into Debt](https://www.leaferjs.com/ui/blog/2026-03-26.html)
 - [PxGrow: One Person, Five Years of Persistence, from Open Source to Profitability](https://www.leaferjs.com/ui/blog/2025-10-31.html)
 - [♫ Blooming Against All Odds: The Story of an Independent Developer](https://www.leaferjs.com/ui/blog/2024-04-08.html)
 
 Every bit of support, feedback, and participation helps LeaferJS keep growing.
 
-- 🌟 **Star the repository:** Your support means a great deal to us.
+- 🌟 **Star the repository:** Help more developers discover LeaferJS.
 - 🐞 **Share feedback:** Every issue is an opportunity to improve.
 - 🤝 **[Join the community](https://www.leaferjs.com/#contact):** Explore web graphics technology alongside fellow developers.
 

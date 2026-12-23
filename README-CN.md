@@ -244,13 +244,14 @@ LeaferJS [始于 2021 年](https://www.leaferjs.com/ui/blog/2023-06-28.html)，�
 **一路走来的故事：**
 
 - [【线下分享】一个人创业五年，从开源到服务大厂](https://www.leaferjs.com/ui/blog/2026-12-15.html)
+- [【线下分享】一个人创业，我的付费客户是怎么来的？](https://www.leaferjs.com/ui/blog/2026-11-24.html)
 - [5 年开源，创造 2000 万价值，我却负债 80 万](https://www.leaferjs.com/ui/blog/2026-03-26.html)
 - [【像素生长】一个人，五年坚持，从开源到盈利](https://www.leaferjs.com/ui/blog/2025-10-31.html)
 - [♫ 绝境中盛开，一位独立开发者的故事](https://www.leaferjs.com/ui/blog/2024-04-08.html)
 
 每一份认可、反馈与参与，都是 LeaferJS 持续生长的力量。
 
-- 🌟 **Star 仓库：** 你的认可对我们至关重要。
+- 🌟 **Star 仓库：** 让更多开发者发现 LeaferJS。
 - 🐞 **提交反馈：** 每一个 Issue 都是我们进步的机会。
 - 🤝 **[加入社区](https://www.leaferjs.com/#contact)：** 与社区开发者共同探索 Web 图形技术。
 
