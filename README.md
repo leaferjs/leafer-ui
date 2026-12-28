@@ -8,7 +8,7 @@ English | [中文](./README-CN.md)
 
 <p align="center">
   <a href="https://www.leaferjs.com" target="_blank">
-    <img src="https://www.leaferjs.com/image/watercolor-logo.jpg?d=122810" width=800 alt="LeaferJS" />
+    <img src="https://www.leaferjs.com/image/watercolor-logo.jpg?d=122810" width=700 alt="LeaferJS" />
   </a>
 </p>
 
