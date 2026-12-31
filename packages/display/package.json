@@ -1,6 +1,6 @@
 {
   "name": "@leafer-ui/display",
-  "version": "2.3.6",
+  "version": "2.4.0",
   "private": true,
   "description": "@leafer-ui/display",
   "author": "Chao (Leafer) Wan",
@@ -19,14 +19,14 @@
     "leaferjs"
   ],
   "dependencies": {
-    "@leafer/core": "2.3.6",
-    "@leafer-ui/data": "2.3.6",
-    "@leafer-ui/display-module": "2.3.6",
-    "@leafer-ui/decorator": "2.3.6",
-    "@leafer-ui/external": "2.3.6"
+    "@leafer/core": "2.4.0",
+    "@leafer-ui/data": "2.4.0",
+    "@leafer-ui/display-module": "2.4.0",
+    "@leafer-ui/decorator": "2.4.0",
+    "@leafer-ui/external": "2.4.0"
   },
   "devDependencies": {
-     "@leafer/interface": "2.3.6",
-     "@leafer-ui/interface": "2.3.6"
+     "@leafer/interface": "2.4.0",
+     "@leafer-ui/interface": "2.4.0"
   }
 }

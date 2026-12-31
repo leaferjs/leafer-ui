@@ -1,6 +1,6 @@
 {
   "name": "@leafer-ui/display-module",
-  "version": "2.3.6",
+  "version": "2.4.0",
   "private": true,
   "description": "@leafer-ui/display-module",
   "author": "Chao (Leafer) Wan",
@@ -19,8 +19,8 @@
     "leaferjs"
   ],
   "dependencies": {
-    "@leafer-ui/data": "2.3.6",
-    "@leafer-ui/bounds": "2.3.6",
-    "@leafer-ui/render": "2.3.6"
+    "@leafer-ui/data": "2.4.0",
+    "@leafer-ui/bounds": "2.4.0",
+    "@leafer-ui/render": "2.4.0"
   }
 }

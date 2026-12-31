@@ -1,6 +1,6 @@
 {
   "name": "leafer-ui",
-  "version": "2.3.6",
+  "version": "2.4.0",
   "description":"LeaferJS is a free, open-source, high-performance, and easy-to-use Canvas engine that can create a million graphic elements in an instant, making it easy to build interactive and editable graphics applications. The infinite canvas engine for the AI era. With AI, everyone can create. Leafer is ideal for AI-powered infinite canvases, AI design tools, AI video creation (short dramas and comic dramas), graphics editing, mini games, interactive applications, and industrial visualization.",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",
@@ -87,18 +87,18 @@
     "eda"
   ],
   "dependencies": {
-    "@leafer/core": "2.3.6",
-    "@leafer/interface": "2.3.6",
-    "@leafer-ui/draw": "2.3.6",
-    "@leafer-ui/core": "2.3.6",
-    "@leafer-ui/interface": "2.3.6",
-    "@leafer-in/interface": "2.3.6"
+    "@leafer/core": "2.4.0",
+    "@leafer/interface": "2.4.0",
+    "@leafer-ui/draw": "2.4.0",
+    "@leafer-ui/core": "2.4.0",
+    "@leafer-ui/interface": "2.4.0",
+    "@leafer-in/interface": "2.4.0"
   },
   "_dependencies": {
-    "@leafer/web-core": "2.3.6",
-    "@leafer/partner": "2.3.6",
-    "@leafer-ui/web": "2.3.6",
-    "@leafer-ui/interaction-web": "2.3.6",
-    "@leafer-ui/partner": "2.3.6"
+    "@leafer/web-core": "2.4.0",
+    "@leafer/partner": "2.4.0",
+    "@leafer-ui/web": "2.4.0",
+    "@leafer-ui/interaction-web": "2.4.0",
+    "@leafer-ui/partner": "2.4.0"
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "@leafer-ui/image",
-  "version": "2.3.6",
+  "version": "2.4.0",
   "private": true,
   "description": "@leafer-ui/image",
   "author": "Chao (Leafer) Wan",
@@ -19,11 +19,11 @@
     "leaferjs"
   ],
   "dependencies": {
-    "@leafer/core": "2.3.6",
-    "@leafer-ui/draw": "2.3.6"
+    "@leafer/core": "2.4.0",
+    "@leafer-ui/draw": "2.4.0"
   },
   "devDependencies": {
-     "@leafer/interface": "2.3.6",
-     "@leafer-ui/interface": "2.3.6"
+     "@leafer/interface": "2.4.0",
+     "@leafer-ui/interface": "2.4.0"
   }
 }

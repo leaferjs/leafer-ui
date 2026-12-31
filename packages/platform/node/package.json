@@ -1,6 +1,6 @@
 {
   "name": "@leafer-ui/node",
-  "version": "2.3.6",
+  "version": "2.4.0",
   "description": "@leafer-ui/node",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",
@@ -28,16 +28,16 @@
     "leaferjs"
   ],
   "dependencies": {
-    "@leafer/interface": "2.3.6",
-    "@leafer-ui/draw": "2.3.6",
-    "@leafer-ui/core": "2.3.6",
-    "@leafer-ui/interface": "2.3.6",
-    "@leafer-in/export": "2.3.6",
-    "@leafer-in/interface": "2.3.6"
+    "@leafer/interface": "2.4.0",
+    "@leafer-ui/draw": "2.4.0",
+    "@leafer-ui/core": "2.4.0",
+    "@leafer-ui/interface": "2.4.0",
+    "@leafer-in/export": "2.4.0",
+    "@leafer-in/interface": "2.4.0"
   },
   "_dependencies": {
-    "@leafer/node-core": "2.3.6",
-    "@leafer/partner": "2.3.6",
-    "@leafer-ui/partner": "2.3.6"
+    "@leafer/node-core": "2.4.0",
+    "@leafer/partner": "2.4.0",
+    "@leafer-ui/partner": "2.4.0"
   }
 }
