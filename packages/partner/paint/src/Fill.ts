@@ -1,7 +1,7 @@
 import { ILeaferCanvas, IRenderOptions } from '@leafer/interface'
 
 import { IImagePaint, ILeafPaint, IUI } from '@leafer-ui/interface'
-import { PaintImage, Paint } from "@leafer-ui/draw"
+import { PaintImage, Paint, isString } from "@leafer-ui/draw"
 
 
 export function fill(fill: string, ui: IUI, canvas: ILeaferCanvas, renderOptions: IRenderOptions): void {
@@ -12,6 +12,9 @@ export function fill(fill: string, ui: IUI, canvas: ILeaferCanvas, renderOptions
 
 export function fills(fills: ILeafPaint[], ui: IUI, canvas: ILeaferCanvas, renderOptions: IRenderOptions): void {
     let item: ILeafPaint, originPaint: IImagePaint, countImage: number
+
+    if(isString(fills)) return fill(fills as string, ui, canvas, renderOptions) // fills 切换计算中，可能会存在纯色 fill 的情况
+
     for (let i = 0, len = fills.length; i < len; i++) {
         item = fills[i], originPaint = item.originPaint as IImagePaint
 

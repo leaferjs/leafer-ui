@@ -7,7 +7,7 @@ import { Paint, PaintImage, ColorConvert } from '@leafer-ui/external'
 
 const { parse, objectToCanvasData } = PathConvert
 const { stintSet } = DataHelper, { hasTransparent } = ColorConvert
-const emptyPaint: ILeafPaint = { originPaint: {} as any }
+const emptyPaint: ILeafPaint[] = []
 const debug = Debug.get('UIData')
 export class UIData extends LeafData implements IUIData {
 
@@ -172,6 +172,7 @@ export class UIData extends LeafData implements IUIData {
         if (isArray(value) && !value.length) {
             this.__removePaint(attrName)
         } else {
+            // 为了避免闪屏，此时遗留的 this._fill 可能会是上一次的纯色值
             if (attrName === 'fill') this.__isFills = true, this._fill || (this._fill = emptyPaint)
             else this.__isStrokes = true, this._stroke || (this._stroke = emptyPaint)
         }
