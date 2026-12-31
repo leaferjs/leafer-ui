@@ -1,6 +1,7 @@
 {
   "name": "@leafer-ui/interaction-miniapp",
   "version": "2.3.6",
+  "private": true,
   "description": "@leafer-ui/interaction-miniapp",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",

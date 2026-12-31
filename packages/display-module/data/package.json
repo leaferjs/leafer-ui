@@ -1,6 +1,7 @@
 {
   "name": "@leafer-ui/data",
   "version": "2.3.6",
+  "private": true,
   "description": "@leafer-ui/data",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",

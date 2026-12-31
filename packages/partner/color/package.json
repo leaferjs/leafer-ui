@@ -1,6 +1,7 @@
 {
   "name": "@leafer-ui/color",
   "version": "2.3.6",
+  "private": true,
   "description": "@leafer-ui/color",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",

@@ -88,14 +88,17 @@
   ],
   "dependencies": {
     "@leafer/core": "2.3.6",
-    "@leafer/partner": "2.3.6",
     "@leafer/interface": "2.3.6",
     "@leafer-ui/draw": "2.3.6",
     "@leafer-ui/core": "2.3.6",
-    "@leafer-ui/web": "2.3.6",
-    "@leafer-ui/interaction-web": "2.3.6",
-    "@leafer-ui/partner": "2.3.6",
     "@leafer-ui/interface": "2.3.6",
     "@leafer-in/interface": "2.3.6"
+  },
+  "_dependencies": {
+    "@leafer/web-core": "2.3.6",
+    "@leafer/partner": "2.3.6",
+    "@leafer-ui/web": "2.3.6",
+    "@leafer-ui/interaction-web": "2.3.6",
+    "@leafer-ui/partner": "2.3.6"
   }
 }

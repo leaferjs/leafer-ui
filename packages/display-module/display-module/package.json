@@ -1,6 +1,7 @@
 {
   "name": "@leafer-ui/display-module",
   "version": "2.3.6",
+  "private": true,
   "description": "@leafer-ui/display-module",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",

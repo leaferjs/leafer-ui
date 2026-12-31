@@ -1,6 +1,7 @@
 {
   "name": "@leafer-ui/bounds",
   "version": "2.3.6",
+  "private": true,
   "description": "@leafer-ui/bounds",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",

@@ -1,6 +1,7 @@
 {
   "name": "@leafer-ui/interaction-web",
   "version": "2.3.6",
+  "private": true,
   "description": "@leafer-ui/interaction-web",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",

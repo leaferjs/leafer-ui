@@ -28,13 +28,15 @@
     "leaferjs"
   ],
   "dependencies": {
-    "@leafer/worker-core": "2.3.6",
-    "@leafer/partner": "2.3.6",
     "@leafer/interface": "2.3.6",
     "@leafer-ui/draw": "2.3.6",
     "@leafer-ui/core": "2.3.6",
-    "@leafer-ui/partner": "2.3.6",
     "@leafer-ui/interface": "2.3.6",
     "@leafer-in/interface": "2.3.6"
+  },
+  "_dependencies": {
+    "@leafer/worker-core": "2.3.6",
+    "@leafer/partner": "2.3.6",
+    "@leafer-ui/partner": "2.3.6"
   }
 }

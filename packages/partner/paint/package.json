@@ -1,6 +1,7 @@
 {
   "name": "@leafer-ui/paint",
   "version": "2.3.6",
+  "private": true,
   "description": "@leafer-ui/paint",
   "author": "Chao (Leafer) Wan",
   "license": "MIT",
